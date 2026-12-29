@@ -21004,6 +21004,15 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
     go(t.dataset.view);
   });
 
+  /* 頁首固定在上方，高度隨視窗寬度變：跳到卡片時讓出這段高度，標題才不會被蓋住 */
+  function padTop() {
+    var t = document.querySelector(".topbar");
+    if (t) document.documentElement.style.scrollPaddingTop = (t.offsetHeight + 8) + "px";
+  }
+  padTop();
+  window.addEventListener("load", padTop);
+  window.addEventListener("resize", padTop);
+
   /* ---------------- judgment reader ---------------- */
   var rd = document.createElement("div");
   rd.className = "reader";
