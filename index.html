@@ -216,6 +216,7 @@ a.pin { font-family: var(--mono); font-size: .92em; white-space: nowrap; }
 .ucard details ul { margin: 0 0 8px; font-size: 14px; }
 .ucard .ulinks { font-size: 13px; margin: 8px 0 0; }
 .srcnote { font-size: 12.5px; color: var(--muted); margin: -4px 0 10px; }
+.moved { font-size: 14px; margin: 0 0 8px; }
 .kind.related { color: var(--muted); border-style: dashed; }
 .u-draft { display: inline-block; font-size: 10.5px; color: var(--warn); border: 1px solid color-mix(in srgb, var(--warn) 45%, transparent);
            border-radius: 4px; padding: 0 5px; margin-right: 6px; vertical-align: 1px; }
@@ -443,7 +444,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
   </p>
   <p>
     這個站是他的個人研究工具：把自己逐案標記的英國 SEP／FRAND 判決，整理成初學者也讀得懂的知識圖譜——
-    先有問題、再有概念、再進判決段落。所有中文解說都能點回英國法院的判決原文或 UK IPO 指引原文。
+    先有問題、再有概念、再進判決段落。中文解說大多附有段號或引句，可以點開或自行對照英國法院的判決原文、UK IPO 指引原文。
   </p>
   <div class="note">
     <b>分析座位</b>　本站對「有利／不利」的判讀，是從<b>實施人／被授權人</b>的席位出發的。同一件判決在權利人席會讀出不同的重點；讀者應自行對照。因子分類法本身（L／R／N）是雙向的，不因席位而變。
@@ -476,7 +477,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
 
   <h2>最新變動：2026年兩件最高法院判決</h2>
   <p>
-    兩件都推翻了上訴法院的見解，站上有些舊說法因此不能再照用。這裡先講改了什麼；受影響的案件、因子、概念、爭點與問答，都另外加上「現況」註記。原來的文字大多保留，看得到見解怎麼變；本來就寫錯的才直接改，改了什麼列在「方法與來源」頁。
+    兩件都推翻了上訴法院的見解，站上有些舊說法因此不能再照用。這裡先講改了什麼；受影響的案件、因子、概念、爭點與問答，都另外加上「現況」註記。原來的文字大多保留，看得到見解怎麼變；直接改掉的，是本來就寫錯的，以及照新判決改寫的幾題短答與因子定義，改了什麼見各處的註記與「方法與來源」頁。
   </p>
   <p style="font-size:13px;color:var(--muted)"><span class="u-draft" id="u-status" hidden>草稿（待審）</span><span id="u-note"></span></p>
   <div class="grid c2" id="u-list"></div>
@@ -494,7 +495,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
 
   <h2>反覆出現的八個因子</h2>
   <p>
-    依觸發案數排序。光看代碼與短名看不懂，所以每一個都展開給四樣東西：<b>一句中文</b>（依字典定義與 UK IPO 錨點翻譯；除了標「草稿（待審）」的，都已核可）、<b>字典定義</b>、<b>公開來源錨點</b>（UK IPO 指引章節或判例段號）、以及<b>它在判決裡實際長什麼樣</b>——從該因子的適用紀錄挑三則帶段號的原文，點段號直接跳進判決。「字典」頁的每一個因子都是同一種卡片，只是那邊列全部 63 個、給全部適用紀錄。
+    依觸發案數排序。光看代碼與短名看不懂，所以每一個都展開給四樣東西：<b>一句中文</b>（依字典定義與 UK IPO 錨點翻譯；除了標「草稿（待審）」的，都已核可）、<b>字典定義</b>、<b>公開來源錨點</b>（UK IPO 指引章節或判例段號）、以及<b>它在判決裡實際長什麼樣</b>——從該因子的適用紀錄挑三則帶段號的原文，點段號直接跳進判決。「字典」頁的每一個因子都是同一種卡片，只是那邊列全部 64 個、給全部適用紀錄。
   </p>
   <div id="i-fac"></div>
 
@@ -525,7 +526,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
   <p class="lede">
     因子字典講的是法院怎麼判；這一頁講的是判決在吵的東西本身叫什麼、為什麼會吵。骨架完全照英國智慧財產局 2024 年 7 月《Standard Essential Patent licensing》指引的章節順序——那份指引就是寫給第一次接觸 SEP 的企業看的。每個概念附一段<b>指引原文逐字引句</b>（建置時自動核對它確實存在於指引全文，對不上就不會出現在這裡；指引全文也嵌在本頁，點「在指引原文中查看」即可自行對照）、一段依原文寫的<b>中文白話</b>、<b>相關因子</b>（進字典）、<b>先備概念</b>，以及<b>相關因子最早出現在哪一件收錄判決</b>。
   </p>
-  <div class="note"><b>已核可</b>　中文白話依引句所在段落翻寫，非新詮釋；25 則的白話、因子對映與先備順序已於 2026-09-08 逐則核可。2026年12月改過的九則還沒有核可，內文後面標「草稿（待審）」；各則的「現況」註記也是。引句可點「在指引原文中查看」自行對照。</div>
+  <div class="note"><b>已核可</b>　中文白話依引句所在段落翻寫，非新詮釋；25 則的白話、因子對映與先備順序已於 2026-09-08 逐則核可。2026年12月改過的九則還沒有核可，內文後面標「草稿（待審）」；各則的「現況」註記由AI依判決撰寫，也還沒有人逐句核可（沒有另外標示）。引句可點「在指引原文中查看」自行對照。</div>
   <h2>建議閱讀順序</h2>
   <p>依先備關係排：前面的概念不懂，後面的讀不動。點任一個跳到卡片。</p>
   <div class="cpath" id="c-path"></div>
@@ -560,7 +561,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
       <p style="font-size:14.5px;margin:0">結構上偏向實施人。例如 <code>validity-essentiality-challenge</code>（挑戰有效性不喪失 FRAND 保護）、<code>forum-access</code>（實施人得自行發動 FRAND 認定訴訟）。</p>
     </div>
     <div class="card fam-R">
-      <p class="kicker"><span class="pill lg">R</span>　Pro-Licensor（12 個）</p>
+      <p class="kicker"><span class="pill lg">R</span>　Pro-Licensor（11 個）</p>
       <p style="font-size:14.5px;margin:0">結構上偏向 SEP 權利人。例如 <code>injunction-right</code>（禁制令請求權）、<code>global-portfolio-norm</code>（全球組合授權為業界常態）。</p>
     </div>
     <div class="card fam-N">
@@ -634,7 +635,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
   </p>
   <div id="detail" style="margin-top:24px"></div>
   <h2>全部教義連結</h2>
-  <p>依較晚的那件判決分組，列出它承接或談到的較早判決。連結最初取自各案tagging檔的§7「Doctrinal edges」，2026年12月對照判決後刪了一些、也補了一些；說明由AI依判決用中文重寫，段號可以點開核對。</p>
+  <p>依較晚的那件判決分組，列出它承接或談到的較早判決。連結最初取自各案tagging檔的§7「Doctrinal edges」，2026年12月對照判決後刪了一些、也補了一些；說明由AI依判決用中文重寫，附有段號，可以打開判決全文對照。</p>
   <div id="edges"></div>
 </main>
 
@@ -673,7 +674,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
   <h2>矩陣讀出來的三件事</h2>
   <div class="grid c3">
     <div class="card"><p class="kicker">共同骨架</p><div id="t-all"></div></div>
-    <div class="card"><p class="kicker">單案獨有</p><div id="t-one"></div></div>
+    <div class="card"><p class="kicker">單案獨有</p><div id="t-one"></div><p style="font-size:13px;color:var(--muted);margin:10px 0 0">N37是2026年12月新設，舊案談同一個問題的紀錄仍在R11。</p></div>
     <div class="card"><p class="kicker">覆蓋缺口</p><div id="t-gap"></div></div>
   </div>
   <div class="note">
@@ -686,7 +687,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
   <p class="kicker" style="margin-top:30px">視圖三</p>
   <h1>因子字典</h1>
   <p class="lede">
-    63 個因子，每一個與入門頁的卡片同構：<b>一句中文</b>（標「草稿（待審）」的還沒核可；已退役或還沒啟用的代碼只有說明。句中的UPSC指GB045，CA是上訴法院，UKSC是最高法院）、<b>字典定義</b>、<b>公開來源錨點</b>（UK IPO 指引章節或判例段號）、<b>首次在哪一案出現</b>、以及<b>在 24 案中的全部適用紀錄</b>（帶段號者可跳進判決，「代表例」是入門頁挑的那三則）。預設依<b>重要度</b>排——觸發案數愈多愈前面，量尺長度就是它在這批判決裡的份量。
+    64 個因子，每一個與入門頁的卡片同構：<b>一句中文</b>（標「草稿（待審）」的還沒核可；已退役或還沒啟用的代碼只有說明。句中的UPSC指GB045，CA是上訴法院，UKSC是最高法院）、<b>字典定義</b>、<b>公開來源錨點</b>（UK IPO 指引章節或判例段號）、<b>首次在哪一案出現</b>、以及<b>在 24 案中的全部適用紀錄</b>（帶段號者可跳進判決，「代表例」是入門頁挑的那三則）。預設依<b>重要度</b>排——觸發案數愈多愈前面，量尺長度就是它在這批判決裡的份量。
   </p>
   <div class="toolbar">
     <input type="search" id="f-q" placeholder="搜尋因子、定義或適用文字…">
@@ -763,7 +764,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
     <b>編號和WIPO Lex現況的差別：</b>本站的編號照2026年4月取得的清單。WIPO Lex後來沒有另編新號，而是把三個舊編號底下的判決換成後來的判決：GB055-j換成<em>Optis v Apple</em>最高法院判決，GB063-j換成<em>Tesla v InterDigital</em>最高法院判決，GB073-j換成<em>Samsung v ZTE</em>上訴判決（[2025] EWCA Civ 1383，本站還沒有收錄）；原來的判決改列附件（2026年12月28日查）。在本站，這三個編號仍指原來那份判決。
   </p>
   <div class="note">
-    <b>為什麼不收 EU 與 US。</b>語料庫另有 EU081（CJEU）與 25 件已 tagging 的美國判決。美國用的是另一套分類法（US-L 15／US-R 9／US-N 20，另有獨立字典），與英國的 L16／R12／N 系列沒有對照表；概念相通但編號完全不同（例如 US-L2 <code>hold-up-prevention</code> 對應英國 L4）。在沒有 crosswalk 之前把兩套碼放進同一張矩陣，會製造出看起來可比、實際不可比的數字。不同法域的專利法本來就不同，這不是工程問題而是分類法問題。
+    <b>為什麼不收 EU 與 US。</b>語料庫另有 EU081（CJEU）與 25 件已 tagging 的美國判決。美國用的是另一套分類法（US-L 15／US-R 9／US-N 20，另有獨立字典），與英國的 L 16／R 11／N 系列沒有對照表；概念相通但編號完全不同（例如 US-L2 <code>hold-up-prevention</code> 對應英國 L4）。在沒有 crosswalk 之前把兩套碼放進同一張矩陣，會製造出看起來可比、實際不可比的數字。不同法域的專利法本來就不同，這不是工程問題而是分類法問題。
   </div>
 
   <h2>資料來源</h2>
@@ -782,7 +783,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
   </table></div>
 
   <h2>解析器踩到的坑</h2>
-  <p>24 份檔案不是同一個世代寫的，格式有四種。這些是解析器實際處理的差異：</p>
+  <p>24 份檔案不是同一個世代寫的，格式不一。下面是解析器實際處理的差異：</p>
   <div class="tbl-wrap"><table>
     <thead><tr><th style="width:150px">差異</th><th>處理方式</th></tr></thead>
     <tbody>
@@ -805,7 +806,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
     <thead><tr><th style="width:190px">查核項目</th><th style="width:78px">結果</th><th>說明</th></tr></thead>
     <tbody>
       <tr><td>段號錨點是否真實存在</td><td><span class="tag add">100.0%</span></td>
-        <td>24案共<b>1244</b>個段號引用，逐一比對判決全文的段落編號，<b>全部存在</b>。
+        <td>24案共<b>1245</b>個段號引用，逐一比對判決全文的段落編號，<b>全部存在</b>。
             2026年12月以前這裡寫25個：6個是比對程式的誤判（判決文字檔換頁後的第一行沒有被認出來），其餘多半是把內文裡別件判決的段號當成本判決的段號，少數是把文字檔的行號當成段號。前一種現在先排除再比對，後一種已改正。</td></tr>
       <tr><td>段號覆蓋率</td><td><span class="tag">96%</span></td>
         <td>538 筆因子適用中 <b>518 筆</b>帶得出段號。新世代的 tagging 有獨立的 Anchor 欄；舊世代（GB045／GB054／GB058／GB059）沒有，段號散在 Application 內文裡，由解析器以正規式撈出當備援。<b>備援撈出來的比 Anchor 欄髒</b>——
@@ -813,9 +814,11 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
       <tr><td>中性引註</td><td><span class="tag add">24 / 24</span></td>
         <td>21件以判決檔首行的<code>Neutral Citation Number</code>與tagging §1逐字比對；最高法院的3件不以該行開頭，改比對判決首頁的引註。</td></tr>
       <tr><td>因子代碼對字典</td><td><span class="tag add">431 中 11 不符</span></td>
-        <td><b>11 個集中在 GB068</b>——該檔 §3／§4 的短名是 v0.9 as-authored 標籤，原檔自身的 audit banner（2026-06-10 M9）已裁示「以 tag CODE 為準，不要把本檔短名當字典名」，本站照辦並在該案卡片標註。另外，GB068有11列連內容也和代碼現在所指的因子不同，每列開頭寫明實際講的是什麼。其他檔案都相符。</td></tr>
-      <tr><td>已退役或未啟用的代碼</td><td><span class="tag">5 個</span></td>
-        <td>N3、N12、N21、N24、N35 仍出現在舊 tagging 檔，但字典 §1–§3 已無定義列（分別是併入 L3、v1.0 合併、改編為 N7.a、升格為 R11、保留編號還沒有啟用）。本站標為「已退役」（N35標「還沒啟用」）並附處置說明，不留白。</td></tr>
+        <td><b>11 個集中在 GB068</b>——該檔寫得早，§3／§4的短名和現在的字典不同；原檔已註明以因子代碼為準，本站照辦並在該案卡片標註。另外，GB068有11列連內容也和代碼現在所指的因子不同，每列開頭寫明實際講的是什麼。其他檔案都相符。</td></tr>
+      <tr><td>已退役或未啟用的代碼</td><td><span class="tag">6 個</span></td>
+        <td>R11、N3、N12、N21、N24、N35 仍出現在舊 tagging 檔，但字典 §1–§3 已無定義列：R11的見解被最高法院推翻，2026年12月退役，改列N37；N3併入L3；N12併入R2；N21改編為N7.a；N24早先升格為R11；N35是保留編號，還沒有啟用。本站標為「已退役」（N35標「還沒啟用」）並附處置說明，不留白。</td></tr>
+      <tr><td>因子字典改版</td><td><span class="tag add">已改寫</span></td>
+        <td>2026年12月29日，照<em>Optis v Apple</em> [2026] UKSC 40改寫字典，方向由作者決定，文字由AI撰寫：R11退役，時效的規則改列新因子N37；N36分成「評價報價」與「法院定條款」兩種情況，N33的定義改指N37；另外在字典全文裡（因子卡只顯示開頭的定義），L6刪去「權利人可以選對自己最有利的條件」那半句，R3、R8、N1刪去「被聯絡前就要主動找權利人、先存權利金」的義務。舊案的R11紀錄都留著，不改標成N37。</td></tr>
       <tr><td>GB066 案名衝突</td><td><span class="tag add">已更正</span></td>
         <td>MTH-j 的教義連結把 GB066 寫成「Floyd LJ CA, <em>Unwired Planet v Huawei</em>」。判決全文為準：<em>Samsung Electronics v Telefonaktiebolaget LM Ericsson／Unwired Planet</em>
             [2016] EWCA Civ 489，合議庭 Tomlinson LJ／Kitchin LJ／Sir Timothy Lloyd——
@@ -829,12 +832,12 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
       <tr><td>英文引文是否逐字</td><td><span class="tag add">429 / 429</span></td>
         <td>標記檔裡加了引號、四個字以上的英文共429段，逐字比對判決全文，全部找得到：414段在該件判決，15段出自站上收錄的其他判決。2026年12月更正以前，有近90段對不上：約7句在判決裡根本沒有（散在Unwired Planet兩件的11處），約20段和原文有出入，其餘是標記者自己的用語或轉述，卻加了引號。前兩種換回原文，後一種拿掉引號。</td></tr>
       <tr><td>GB063、GB057 標記內容</td><td><span class="tag add">已更正</span></td>
-        <td>GB063的標記檔把Arnold LJ不同意見書的論述寫成法院的見解，也有段號與出處寫錯；2026年12月逐列對照判決，改寫52行、刪去6行。GB057同樣改寫30行、刪去2行：有的把Nokia的主張寫成法官的看法，另有6處把Nokia的FRAND承諾寫成「不是第三人利益契約」；判決說它是，只是受益人也要承擔取得授權的義務（¶133、¶137）。</td></tr>
+        <td>GB063的標記檔把Arnold LJ不同意見書的論述寫成法院的見解，也有段號與出處寫錯；2026年12月逐列對照判決，改寫52行、刪去6行。GB057同樣改寫28行、刪去2行：有的把Nokia的主張寫成法官的看法，另有6處把Nokia的FRAND承諾寫成「不是第三人利益契約」；判決說它是，只是受益人也要承擔取得授權的義務（¶133、¶137）。</td></tr>
     </tbody>
   </table></div>
 
   <h2>本站自己加的判斷</h2>
-  <p>以下三項不是原檔欄位，是本站為了做出矩陣而加的詮釋。錯了請直接改 <code>tools/build_graph.py</code> 開頭的對照表。</p>
+  <p>以下三項不是原檔欄位，是本站為了做出矩陣而加的詮釋。</p>
   <h3>一、當事人 → 角色對映</h3>
   <p>§2 原檔只寫 <code>Pro-&lt;當事人&gt;</code>。要做跨案統計必須先把當事人轉成角色：</p>
   <div id="rolemap"></div>
@@ -860,7 +863,7 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
   <div class="ai-disclaimer" data-disclaimer></div>
   <p>
     適用範圍：入門頁的「最新變動」、「你想知道什麼」與「故事線」、案件摘要抽屜的「先讀這幾段」、各處的「現況」註記，以及標有
-    <span class="ai-tag">AI 抽取</span> 的內容。這些是 AI 依人工設計的框架，從 tagging 檔與判決全文抽取、翻寫而成；段號與引句在建置時經機械核對，但<b>「這一段是否真的支持這句話」</b>沒有人逐句看過。因子中文與概念白話則已經人工逐句核可，不在此列；例外是2026年12月改過意思的幾句：因子L4、L6、L16、N1、N23、N25、N26、N29、N30、N36、R7、R8、R10、R12的一句中文，以及「標準組織的 IPR 政策」「公平與合理」「挾持」「拖延」「三套法律框架」「交叉授權」「在價值鏈的哪一層授權」「通知」「「願意」的被授權人」這九則概念（交叉授權改了三句，其餘各一句），還沒有核可，頁面上標「草稿（待審）」（因子L3、L9、R3、N4、N8、N14、N18只更正了引用的出處或段號）。本站非營利、非法律意見。
+    <span class="ai-tag">AI 抽取</span> 的內容。這些是 AI 依人工設計的框架，從 tagging 檔與判決全文抽取、翻寫而成；段號與引句在建置時經機械核對，但<b>「這一段是否真的支持這句話」</b>沒有人逐句看過。因子中文與概念白話則已經人工逐句核可，不在此列；例外是2026年12月新寫或改過意思的幾句：因子L4、L6、L16、N1、N11、N23、N25、N26、N29、N30、N36、N37、R7、R8、R10、R12的一句中文，以及「標準組織的 IPR 政策」「公平與合理」「挾持」「拖延」「三套法律框架」「交叉授權」「在價值鏈的哪一層授權」「通知」「「願意」的被授權人」這九則概念（交叉授權改了三句，其餘各一句），還沒有核可，頁面上標「草稿（待審）」（因子L3、L9、R3、N4、N8、N14、N18只更正了引用的出處或段號）。本站非營利、非法律意見。
   </p>
 
   <h2>收錄範圍與更新：收什麼、更新到多新，是人的決定</h2>
@@ -870,12 +873,12 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
   </p>
   <details id="later-list" class="note"></details>
   <p>
-    站上每一個數字都是<b>某個收錄範圍內的快照</b>。判例會被上訴修正、被後案區辨；新判決會出現。但這個站<b>不自動更新</b>——沒有任何判決會在沒人讀過、沒人標記過的情況下進來。
+    站上每一個數字都是<b>某個收錄範圍內的快照</b>。判例會被上訴修正、被後案區辨；新判決會出現。但這個站<b>不自動更新</b>——要不要收一件判決，由作者決定；每一件都先逐案標記過才進來，核對情形見上方查核紀錄。
   </p>
   <ol>
-    <li><b>人工策展</b>——一件判決要進站，先要有人逐案寫完 12 節格式的 tagging（因子、爭點、教義連結、段號）。這一步就是編輯判斷：這件值不值得收、它在譜系裡的位置、對哪一席有利。「更新到多新才妥當」也在這裡決定，不是由工具決定。<code>tools/refresh.py</code> 只是把已經標記好的檔案同步進來、重建、打包、印變更報告——
+    <li><b>人工策展</b>——一件判決要進站，先由作者決定收不收，再逐案寫完12節格式的tagging（因子、爭點、教義連結、段號）。這件值不值得收、更新到多新才妥當，由作者決定，不是由工具決定。<code>tools/refresh.py</code> 只是把已經標記好的檔案同步進來、重建、打包、印變更報告——
         它是搬運工，不是編輯。</li>
-    <li><b>現況層</b>——每案摘要抽屜的「後續處理」列出這案之後被哪些收錄案修正／區辨／肯認／延伸（依自動判定的關係類型，方向可靠、類型僅供參考），以及 tagging §11 的「接下來要盯什麼」。故事線上被後案修正或區辨的案子會標 <span class="status-mod">▲ 後續有修正／區辨</span>。上級審改判或推翻的，另外逐條寫成「現況」註記，掛在受影響的案件、因子、概念、爭點與先讀段落上；原來的文字大多保留，看得到見解怎麼變；本來就寫錯的才直接改，見上方查核紀錄。</li>
+    <li><b>現況層</b>——每案摘要抽屜的「後續處理」列出這案之後被哪些收錄案修正／區辨／肯認／延伸（依自動判定的關係類型，方向可靠、類型僅供參考），以及 tagging §11 的「接下來要盯什麼」。故事線上被後案修正或區辨的案子會標 <span class="status-mod">▲ 後續有修正／區辨</span>。上級審改判或推翻的，另外逐條寫成「現況」註記，掛在受影響的案件、因子、概念、爭點與先讀段落上；原來的文字大多保留，看得到見解怎麼變；直接改掉的，是本來就寫錯的，以及照新判決改寫的幾題短答與因子定義，見各處的註記與上方查核紀錄。</li>
   </ol>
   <div class="note"><b>語料庫待辦</b>　US 25 件已 tagging 但用另一套分類法（需 UK↔US 對照表）；US 9 件已轉文字未 tagging；其餘 8 法域 76 件未轉文字（DE 20、IN 17、NL 15、JP 10、CN 5、BR 4、KR 3、PC 2）。這些不在本站範圍，列在這裡是提醒它們存在。</div>
 
@@ -1325,9 +1328,12 @@ window.LEX = {
    "quotesOwn": "414",
    "quotesOther": "15",
    "quotesRest": "0",
-   "textFix": "859",
+   "textFix": "843",
    "quotesOk": "429",
    "quotesLine": "全部找得到：414段在該件判決，15段出自站上收錄的其他判決。",
+   "factors": "64",
+   "factorsRetired": "6",
+   "zhDraft": "L4、L6、L16、N1、N11、N23、N25、N26、N29、N30、N36、N37、R7、R8、R10、R12",
    "cases": "24",
    "gb": "18",
    "extra": "6",
@@ -1336,7 +1342,7 @@ window.LEX = {
    "ext": "50",
    "mb": "4.5",
    "pinsLine": "<b>全部存在<\/b>。",
-   "pins": "1244",
+   "pins": "1245",
    "pinsBad": "0",
    "pinsBadPct": "0.0%",
    "pinsOkPct": "100.0%",
@@ -5867,7 +5873,9 @@ window.LEX = {
    "outDeg": 8,
    "laterTreatment": {},
    "flagModified": false,
-   "newFactors": [],
+   "newFactors": [
+    "N37"
+   ],
    "readFirst": [
     {
      "anchor": "¶178-183",
@@ -6109,6 +6117,7 @@ window.LEX = {
    },
    "hits": 14,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6125,6 +6134,7 @@ window.LEX = {
    "update": null,
    "hits": 4,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6151,6 +6161,7 @@ window.LEX = {
    },
    "hits": 10,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6183,6 +6194,7 @@ window.LEX = {
    },
    "hits": 16,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6211,6 +6223,7 @@ window.LEX = {
    },
    "hits": 5,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6243,6 +6256,7 @@ window.LEX = {
    },
    "hits": 20,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6273,6 +6287,7 @@ window.LEX = {
    },
    "hits": 15,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6289,6 +6304,7 @@ window.LEX = {
    "update": null,
    "hits": 14,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6297,8 +6313,8 @@ window.LEX = {
    "sub": "L",
    "slug": "counteroffer-right",
    "gloss": "Licensee's right to make a FRAND counter-offer",
-   "anchorSrc": "§4.2 \"The potential licensee can accept the offer or make a FRAND counteroffer\"; Unwired Planet [2020] UKSC 37 ¶116-119; InterDigital v Lenovo [2024] EWCA Civ 743 ¶231, ¶276",
-   "srcNote": "2026-12-24更正：最惠待遇條款談在UKSC 37 ¶116–119，原列¶114談的是單一價目表。",
+   "anchorSrc": "§4.2 \"The potential licensee can accept the offer or make a FRAND counteroffer\"; Unwired Planet [2020] UKSC 37 ¶116-119; InterDigital v Lenovo [2024] EWCA Civ 743 ¶276",
+   "srcNote": "2026-12-29更正：原列的EWCA Civ 743 ¶231是轉述InterDigital的主張，已拿掉；法院自己的認定在¶276。2026-12-24更正：最惠待遇條款談在UKSC 37 ¶116–119，原列¶114談的是單一價目表。",
    "zh": "反要約權：實施人可以接受要約，也可以提出自己的 FRAND 反要約；但這不等於有權要求最惠待遇（UK IPO §4.2；UPSC ¶116-119）。",
    "zhStatus": "adopted",
    "firstCase": "UPHC-j",
@@ -6319,6 +6335,7 @@ window.LEX = {
    },
    "hits": 5,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6354,6 +6371,7 @@ window.LEX = {
    },
    "hits": 19,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6370,6 +6388,7 @@ window.LEX = {
    "update": null,
    "hits": 6,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6386,6 +6405,7 @@ window.LEX = {
    "update": null,
    "hits": 1,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6413,6 +6433,7 @@ window.LEX = {
    },
    "hits": 12,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6429,6 +6450,7 @@ window.LEX = {
    "update": null,
    "hits": 7,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6445,6 +6467,7 @@ window.LEX = {
    "update": null,
    "hits": 9,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6476,6 +6499,7 @@ window.LEX = {
    },
    "hits": 7,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6484,8 +6508,8 @@ window.LEX = {
    "sub": "N-D",
    "slug": "willing-licensee-test",
    "gloss": "Conduct-based test of whether implementer's behaviour demonstrates willingness",
-   "anchorSrc": "Unwired Planet v Huawei [2017] EWHC 711 (Pat) ¶708; Unwired Planet [2020] UKSC 37 ¶158; InterDigital v Lenovo [2023] EWHC 1583 (Pat) ¶538, ¶540-543, ¶932-934, ¶943; Nokia v Oppo [2023] EWHC 1912 (Pat) [313]; Lenovo v InterDigital [2024] EWHC 596 (Ch) ¶13(viii); Lenovo v InterDigital [2024] EWHC 1036 (Pat) ¶19, ¶38; InterDigital v Lenovo [2024] EWCA Civ 743 ¶187, ¶210, ¶214; Optis v Apple [2026] UKSC 40 ¶173, ¶182, ¶187-191",
-   "srcNote": "2026-12-23補入最高法院2026年的判決。2026-12-28更正：「不論客觀上的FRAND條件是什麼都願意接受」這個定義出自Birss J的一審判決（¶708），UKSC 37 ¶158是就該案事實說的。EWCA Civ 743 ¶187要求實施人主動聯絡、先存權利金，最高法院不採；[2023] EWHC 1583 ¶543舉的例子（過去的權利金只肯付最近幾年），遇到已罹於時效的銷售時不能照用（Optis v Apple [2026] UKSC 40 ¶182、¶219）。",
+   "anchorSrc": "Unwired Planet v Huawei [2017] EWHC 711 (Pat) ¶708; Unwired Planet [2020] UKSC 37 ¶158; InterDigital v Lenovo [2023] EWHC 1583 (Pat) ¶538, ¶540-543, ¶932-934, ¶943; Nokia v Oppo [2023] EWHC 1912 (Pat) [313]; Lenovo v InterDigital [2024] EWHC 596 (Ch) ¶13(viii); Lenovo v InterDigital [2024] EWHC 1036 (Pat) ¶19, ¶38; Optis v Apple [2022] EWCA Civ 1411 ¶68, ¶71, ¶76; InterDigital v Lenovo [2024] EWCA Civ 743 ¶187 (duty to contact owners and set money aside disapproved); Optis v Apple [2026] UKSC 40 ¶173, ¶182, ¶187-191",
+   "srcNote": "2026-12-23補入最高法院2026年的判決。2026-12-29更正：原列的EWCA Civ 743 ¶210、¶214談的是利息，已拿掉；補入[2022] EWCA Civ 1411：這件上訴判決說，實施人要避免禁制令，可以承諾接受法院所定的授權，但不能等條件出來再決定要不要（¶76）。2026-12-28更正：「不論客觀上的FRAND條件是什麼都願意接受」這個定義出自Birss J的一審判決（¶708），UKSC 37 ¶158是就該案事實說的。EWCA Civ 743 ¶187要求實施人主動聯絡、先存權利金，最高法院不採；[2023] EWHC 1583 ¶543舉的例子（過去的權利金只肯付最近幾年），遇到已罹於時效的銷售時不能照用（Optis v Apple [2026] UKSC 40 ¶182、¶219）。",
    "zh": "「願意被授權人」的判準：不論客觀上的FRAND條件是什麼都願意接受，而不是只願意接受自己挑選範圍的授權（UPHC ¶708；最高法院就該案事實也這樣看，UPSC ¶158）。",
    "zhStatus": "draft",
    "firstCase": "UPHC-j",
@@ -6513,6 +6537,7 @@ window.LEX = {
    },
    "hits": 22,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6539,6 +6564,7 @@ window.LEX = {
    },
    "hits": 11,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6546,7 +6572,7 @@ window.LEX = {
    "fam": "N",
    "sub": "N",
    "slug": "nd-general-vs-hardedged",
-   "gloss": "v1.0 併入 L3（原 `nd-general-vs-hardedged`）——ND 作為一般基準 vs 硬性最惠待遇的解釋軸，現為 L3 的解釋次結構。",
+   "gloss": "早先併入 L3（原 `nd-general-vs-hardedged`）——ND 作為一般基準 vs 硬性最惠待遇的解釋軸，現為 L3 的解釋次結構。",
    "anchorSrc": "",
    "srcNote": "",
    "zh": "",
@@ -6555,6 +6581,7 @@ window.LEX = {
    "update": null,
    "hits": 2,
    "retired": true,
+   "movedTo": "L3",
    "used": true
   },
   {
@@ -6571,6 +6598,7 @@ window.LEX = {
    "update": null,
    "hits": 6,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6597,6 +6625,7 @@ window.LEX = {
    },
    "hits": 19,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6613,6 +6642,7 @@ window.LEX = {
    "update": null,
    "hits": 2,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6641,6 +6671,7 @@ window.LEX = {
    },
    "hits": 6,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6670,6 +6701,7 @@ window.LEX = {
    },
    "hits": 8,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6686,6 +6718,7 @@ window.LEX = {
    "update": null,
    "hits": 13,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6702,6 +6735,7 @@ window.LEX = {
    "update": null,
    "hits": 1,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6718,6 +6752,7 @@ window.LEX = {
    "update": null,
    "hits": 1,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6725,7 +6760,7 @@ window.LEX = {
    "fam": "N",
    "sub": "N",
    "slug": "portfolio-licensing-practice",
-   "gloss": "v1.0 合併（原 `portfolio-licensing-practice`）——組合授權作為商業慣例證據，用以支持全球費率。",
+   "gloss": "早先併入 R2（原 `portfolio-licensing-practice`）——組合授權作為商業慣例證據，用以支持全球費率。",
    "anchorSrc": "",
    "srcNote": "",
    "zh": "",
@@ -6734,6 +6769,7 @@ window.LEX = {
    "update": null,
    "hits": 3,
    "retired": true,
+   "movedTo": "R2",
    "used": true
   },
   {
@@ -6750,6 +6786,7 @@ window.LEX = {
    "update": null,
    "hits": 1,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6766,6 +6803,7 @@ window.LEX = {
    "update": null,
    "hits": 9,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6800,6 +6838,7 @@ window.LEX = {
    },
    "hits": 21,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6826,6 +6865,7 @@ window.LEX = {
    },
    "hits": 2,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6852,6 +6892,7 @@ window.LEX = {
    },
    "hits": 2,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6878,6 +6919,7 @@ window.LEX = {
    },
    "hits": 4,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6894,6 +6936,7 @@ window.LEX = {
    "update": null,
    "hits": 1,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6920,6 +6963,7 @@ window.LEX = {
    },
    "hits": 3,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6927,7 +6971,7 @@ window.LEX = {
    "fam": "N",
    "sub": "N",
    "slug": "top-down-patent-counting",
-   "gloss": "v1.0 改編為 N7.a（專利計數研究，如 PA Consulting／Cyber Creative），僅保留為舊引用的別名。",
+   "gloss": "早先改編為 N7.a（專利計數研究，如 PA Consulting／Cyber Creative），僅保留為舊引用的別名。",
    "anchorSrc": "",
    "srcNote": "",
    "zh": "",
@@ -6936,6 +6980,7 @@ window.LEX = {
    "update": null,
    "hits": 2,
    "retired": true,
+   "movedTo": "N7",
    "used": true
   },
   {
@@ -6965,6 +7010,7 @@ window.LEX = {
    },
    "hits": 4,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6981,6 +7027,7 @@ window.LEX = {
    "update": null,
    "hits": 3,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -6988,7 +7035,7 @@ window.LEX = {
    "fam": "N",
    "sub": "N",
    "slug": "limitation-period-and-past-sales-release",
-   "gloss": "v1.0 升格為 R11（願意授權關係凌駕國內時效期間，過去銷售仍須按 FRAND 費率全額支付）。",
+   "gloss": "早先升格為R11（願意授權關係凌駕國內時效期間，過去銷售仍須按FRAND費率全額支付）。R11又在2026年12月退役，改列N37。",
    "anchorSrc": "",
    "srcNote": "",
    "zh": "",
@@ -6996,7 +7043,7 @@ window.LEX = {
    "firstCase": "GB054-j",
    "update": {
     "label": "後來的R11已被推翻",
-    "zh": "這個因子併入R11，而R11「過去銷售仍須全額支付」的見解，已在2026年12月2日被最高法院推翻（¶219）。",
+    "zh": "這個因子早先併入R11。R11「過去銷售仍須全額支付」的見解，在2026年12月2日被最高法院推翻（¶219），R11因此退役，現行規則改列N37。",
     "by": "OASC-j",
     "pins": {
      "OASC-j": [
@@ -7008,6 +7055,7 @@ window.LEX = {
    },
    "hits": 2,
    "retired": true,
+   "movedTo": "N37",
    "used": true
   },
   {
@@ -7024,6 +7072,7 @@ window.LEX = {
    "update": null,
    "hits": 7,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7054,6 +7103,7 @@ window.LEX = {
    },
    "hits": 1,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7081,6 +7131,7 @@ window.LEX = {
    },
    "hits": 12,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7097,6 +7148,7 @@ window.LEX = {
    "update": null,
    "hits": 13,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7127,6 +7179,7 @@ window.LEX = {
    },
    "hits": 6,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7166,6 +7219,7 @@ window.LEX = {
    },
    "hits": 8,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7194,6 +7248,7 @@ window.LEX = {
    },
    "hits": 7,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7220,6 +7275,7 @@ window.LEX = {
    },
    "hits": 2,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7227,7 +7283,7 @@ window.LEX = {
    "fam": "N",
    "sub": "N-D",
    "slug": "interest-on-past-royalties-frand",
-   "gloss": "是否就過去期間之權利金加計利息。時間價值對雙方對稱，外觀上的不對稱來自 limitation-override 的付款期間，非因子本身有方向性。",
+   "gloss": "是否就過去期間之權利金加計利息。時間價值對雙方對稱；看起來偏向權利人，是因為先決定了哪些過去銷售要付錢（見N37），不是這個因子本身有方向。",
    "anchorSrc": "Sempra Metals Ltd v IRC [2007] UKHL 34 [5]; ETSI Guide §4.5; Huawei v ZTE C-170/13 [67]; InterDigital v Lenovo [2024] EWCA Civ 743 ¶207-227, ¶290; [2023] EWHC 1578 (Pat) [14]-[34]",
    "srcNote": "2026-12-24更正：Mellor J談過去權利金利息的，是InterDigital v Lenovo的後續判決[2023] EWHC 1578 (Pat)（EWCA Civ 743 ¶1、¶162），原列的[2024] EWHC 350是錯的案號。ETSI指南沒有契約效力（Optis v Apple [2026] UKSC 40 ¶188）；利息本身，最高法院沒有處理。",
    "zh": "過去權利金加計利息：對過去期間的權利金要不要算利息；時間價值對雙方對稱，因子本身無方向（Sempra Metals；ID v Lenovo CA ¶207-227）。",
@@ -7250,6 +7306,7 @@ window.LEX = {
    },
    "hits": 2,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7279,6 +7336,7 @@ window.LEX = {
    },
    "hits": 1,
    "retired": true,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7286,15 +7344,15 @@ window.LEX = {
    "fam": "N",
    "sub": "N-D",
    "slug": "range-of-rates-shape-constraint",
-   "gloss": "FRAND 條件是一個區間而非單點：權利人只須以對自己最有利的 FRAND 條件授權（R 向），但認定結果不應呈現超出證據所能支撐的精確度（L 向）——雙向的形狀限制。",
-   "anchorSrc": "Unwired Planet [2020] UKSC 37 [29] (recounting the Court of Appeal); InterDigital v Lenovo [2024] EWCA Civ 743 ¶267, ¶275, ¶280; GB050-j ¶70; GB055-j ¶143; GB053-j ¶22; Optis v Apple [2026] UKSC 40 ¶171-176",
-   "srcNote": "2026-12-24更正：原列的UKSC 37 [30]、[114]與EWCA Civ 743 ¶276談的是別的事。法院自己定條款時不能有區間，見Optis v Apple [2026] UKSC 40 ¶174-176。",
-   "zh": "FRAND 是區間不是點：權利人只須以對自己最有利的 FRAND 條件授權（R 向），但法院的認定不該精確到超出證據所能支撐（L 向）——雙向的形狀限制（UPSC [29]轉述上訴法院的見解；ID v Lenovo CA ¶267、¶275）。",
+   "gloss": "FRAND是一個區間還是一個數字，看法院在做什麼。法院還沒有定出條款，只是評價報價或已談成的條款：容許合理的差距，雙方都適用。法院自己定條款：同一種授權使用只能有一組條款、一個費率，看到幾個同樣公平合理的費率就取中間。法院的數字是估計，不是精算。",
+   "anchorSrc": "Optis v Apple [2026] UKSC 40 ¶169, ¶171-176; Unwired Planet v Huawei [2018] EWCA Civ 2344 [121], [125] (second half of [125] disapproved); Unwired Planet [2020] UKSC 37 [29] (recounting the Court of Appeal); InterDigital v Lenovo [2024] EWCA Civ 743 ¶253, ¶275(i), ¶280 (the court's figure is an estimate); no longer good where the court sets the terms (owner may choose the terms most favourable to itself): InterDigital v Lenovo [2024] EWCA Civ 743 ¶33, ¶267, ¶275(ii); GB050-j ¶70; GB053-j ¶22; GB100-j ¶53; held wrong on appeal: GB055-j ¶143",
+   "srcNote": "2026-12-29隨字典改版重列。2026-12-24更正：原列的UKSC 37 [30]、[114]與EWCA Civ 743 ¶276談的是別的事。",
+   "zh": "FRAND是區間還是一個數字，要看法院在做什麼：法院還沒有定出條款，只是評價一方的報價或已談成的條款時，容許合理的差距，對雙方都一樣；法院自己定條款時，同一種授權使用只有一組條款、一個費率，有幾個同樣公平合理的費率就取中間（Optis v Apple [2026] UKSC 40 ¶172-176）。定出來的數字是估計，不該裝得比證據精確（ID v Lenovo CA ¶253、¶275(i)、¶280）。",
    "zhStatus": "draft",
    "firstCase": "UPCA-j",
    "update": {
-    "label": "要分成兩種情況",
-    "zh": "評價一次報價或一份已簽的授權時，仍容許合理差距（¶172–173）。法院自己定條款時，就同一種授權使用只有一組條款、一個費率；有幾個同樣公平合理的費率就取中間（¶174–176）。法院自己定費率時，「有區間就由權利人取最有利的一端」不再成立（¶171、¶174）。",
+    "label": "定義已照新判決改寫",
+    "zh": "以前的說法是：FRAND是一個區間，權利人可以選對自己最有利的一端。法院自己定費率時，這不再成立（¶171、¶174）：同一種授權使用只有一組條款、一個費率，有幾個同樣公平合理的費率就取中間（¶174–176）。評價一次報價或一份已簽的授權時，仍容許合理差距，對雙方都一樣（¶172–173）。",
     "by": "OASC-j",
     "pins": {
      "OASC-j": [
@@ -7306,6 +7364,37 @@ window.LEX = {
    },
    "hits": 2,
    "retired": false,
+   "movedTo": "",
+   "used": true
+  },
+  {
+   "id": "N37",
+   "fam": "N",
+   "sub": "N-D",
+   "slug": "limitation-relevance-negotiation-tolling",
+   "gloss": "When a court assesses FRAND terms, limitation periods count, but time spent negotiating does not count against the SEP owner",
+   "anchorSrc": "Optis v Apple [2026] UKSC 40 ¶178-220 (esp. ¶179, ¶182-183, ¶186, ¶198, ¶200-201, ¶219-220); overruled so far as they hold limitation irrelevant (the result in InterDigital on the period of past sales stands, and time spent negotiating is still disregarded, Optis ¶179): InterDigital v Lenovo [2024] EWCA Civ 743 ¶186-198, ¶206, ¶289; [2023] EWHC 1583 (Pat) ¶520-535, ¶540-545; Panasonic v Xiaomi [2024] EWCA Civ 1143 (as reaffirming that point, Optis ¶178)",
+   "srcNote": "",
+   "zh": "時效有影響，談判時間不算：法院定FRAND條款時要考慮時效，原則上不能要求被授權人為談判開始時已罹於時效的過去銷售付費；但談判所花的時間不計入時效，拖延得不到好處（Optis v Apple [2026] UKSC 40 ¶179、¶183、¶200、¶219）。",
+   "zhStatus": "draft",
+   "firstCase": "OASC-j",
+   "update": {
+    "label": "2026年12月新設，取代R11",
+    "zh": "還有四點沒有定論。一、談判從哪一天算起：判決有幾種說法，雙方接觸之後（¶179）、權利人聯絡並主張需要授權而且談判已經開始（¶200）、談判開始之日（¶219）；用在本案時，看的是Optis第一次向Apple出面的2017年初（¶220）。權利人發了通知、對方不理的情形，沒有明說。二、各國時效期間不同時怎麼算：只說要考慮組合中相當比例專利申請地的時效期間（¶219），本案沒有人主張更短的外國時效（¶220）。三、個案事實可能讓付費期間更短或更長，但判決沒有舉例（¶219）。四、這件的義務來自ETSI的政策，其他標準組織的承諾是不是一樣，沒有明說。舊案談同一個問題的紀錄，留在已退役的R11。",
+    "by": "OASC-j",
+    "pins": {
+     "OASC-j": [
+      "179",
+      "200",
+      "219-220"
+     ]
+    },
+    "kind": "note",
+    "tag": "新設"
+   },
+   "hits": 1,
+   "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7333,6 +7422,7 @@ window.LEX = {
    },
    "hits": 18,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7369,6 +7459,7 @@ window.LEX = {
    },
    "hits": 22,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7402,6 +7493,7 @@ window.LEX = {
    },
    "hits": 16,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7428,6 +7520,7 @@ window.LEX = {
    },
    "hits": 5,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7444,6 +7537,7 @@ window.LEX = {
    "update": null,
    "hits": 7,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7476,6 +7570,7 @@ window.LEX = {
    },
    "hits": 20,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7505,6 +7600,7 @@ window.LEX = {
    },
    "hits": 18,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7533,6 +7629,7 @@ window.LEX = {
    },
    "hits": 11,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7564,6 +7661,7 @@ window.LEX = {
    },
    "hits": 21,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7595,6 +7693,7 @@ window.LEX = {
    },
    "hits": 13,
    "retired": false,
+   "movedTo": "",
    "used": true
   },
   {
@@ -7602,29 +7701,30 @@ window.LEX = {
    "fam": "R",
    "sub": "R",
    "slug": "limitation-override-lifelong-payment",
-   "gloss": "時效抗辯的排除：過去期間的權利金義務不因時效而消滅，實施人須就全部使用期間付費。",
-   "anchorSrc": "§1.2 (hold-out analogy); InterDigital v Lenovo [2023] EWHC 1583 (Pat) ¶523, ¶528-535, ¶540-546, ¶944; [2023] EWHC 1577 (Pat) ¶40; InterDigital v Lenovo [2024] EWCA Civ 743 ¶186-206, ¶231, ¶276, ¶289; overruled on limitation: Optis v Apple [2026] UKSC 40 ¶178-220",
-   "srcNote": "2026-12-23補入：這些段落的時效見解已被Optis v Apple [2026] UKSC 40推翻。",
-   "zh": "時效不擋過去權利金：願意授權關係凌駕國內時效期間，實施人對全部使用期間都要按 FRAND 費率付費（ID v Lenovo [2023] EWHC 1583 ¶528-535；CA ¶186-206）。",
-   "zhStatus": "adopted",
+   "gloss": "2026年12月退役，現行規則改列N37。原來說：時效不擋過去權利金，實施人對全部使用期間都要付費；最高法院推翻了（[2026] UKSC 40 ¶219）。出處：ID v Lenovo [2023] EWHC 1583 ¶528–535；CA ¶186–206。",
+   "anchorSrc": "§1.2 (hold-out analogy); InterDigital v Lenovo [2023] EWHC 1583 (Pat) ¶523, ¶528-535, ¶540-546, ¶944; [2023] EWHC 1577 (Pat) ¶40; InterDigital v Lenovo [2024] EWCA Civ 743 ¶186-206, ¶276, ¶289; overruled on limitation by Optis v Apple [2026] UKSC 40 ¶178-220",
+   "srcNote": "2026-12-23補入：這些段落的時效見解已被Optis v Apple [2026] UKSC 40推翻（¶276談的是最惠待遇，最高法院沒有談）。2026-12-29拿掉EWCA Civ 743 ¶231：那一段是轉述InterDigital的主張。",
+   "zh": "",
+   "zhStatus": "",
    "firstCase": "UPHC-j",
    "update": {
     "label": "這個見解已被推翻",
-    "zh": "原則上，不能要求被授權人為已罹於時效的請求付費（¶183、¶219）。法院定條款時，要考慮組合中相當比例專利申請地的時效期間（¶219）。留下來的只有一半：雙方接觸並開始談判之後所花的時間不計入時效，拖延談判得不到好處（¶179、¶200）。個案事實可能讓付費期間更短或更長（¶219）。",
+    "zh": "這個因子說，過去的銷售不管多久以前都要付費。最高法院在2026年12月2日推翻了（¶219）：原則上，不能要求被授權人為已罹於時效的請求付費（¶183、¶219）。留下來的只有一半：雙方接觸並開始談判之後所花的時間不計入時效（¶179、¶200）。這個代碼已退役，現行規則改列N37；下面舊案的紀錄留著，看得到見解怎麼變。",
     "by": "OASC-j",
     "pins": {
      "OASC-j": [
       "179",
       "183",
-      "200-201",
+      "200",
       "219"
      ]
     },
     "kind": "over",
     "tag": "已推翻"
    },
-   "hits": 7,
-   "retired": false,
+   "hits": 6,
+   "retired": true,
+   "movedTo": "N37",
    "used": true
   },
   {
@@ -7664,6 +7764,7 @@ window.LEX = {
    },
    "hits": 7,
    "retired": false,
+   "movedTo": "",
    "used": true
   }
  ],
@@ -11242,7 +11343,7 @@ window.LEX = {
    "asAuthored": "limitation-irrelevance / past-sales-full-rate (Mellor J)",
    "update": {
     "label": "已推翻",
-    "zh": "這些理由，最高法院認為都沒有說服力（¶184–207），見解已被推翻（¶219）。",
+    "zh": "上訴法院用來支持「時效無關」的六個理由，最高法院認為都沒有說服力（¶184–207），見解已被推翻（¶219）。不過接觸之後，有意願的雙方會先談妥時效停止，最高法院同意（¶186）；拖延對權利人不利的理由，在權利人聯絡並開始談判之後仍有力（¶200）。這一列另外提到的「只對將來生效」與最惠待遇兩點，最高法院沒有談。",
     "by": "OASC-j",
     "pins": {
      "OASC-j": [
@@ -12686,15 +12787,20 @@ window.LEX = {
    "anchor": "¶10, ¶50-53, ¶57, ¶64-65, ¶70",
    "text": "Amazon has undertaken to take a licence on the terms the court determines to be RAND (¶10, ¶57); its case for an interim licence rests on this (¶54-57), and the court makes no finding on willingness. \"Because of the severe sanctions that may be imposed for breach of such an undertaking, one can be confident that Amazon will comply with it\" (¶57). The undertaking means that Nokia is assured of royalties at the rate determined to be RAND, with interest on past sales (¶57); on that footing the court finds it arguable, and no more, that Nokia's pursuit of injunctions is not in good faith (¶64-65, ¶70). Pairs with GB068-j's range-of-FRAND settlement (¶53) + retrospective-global-licence finding (¶57 citing CA 743 at [170]-[206]) + interest-on-past-royalties (¶57 citing [207]-[227]) — the implementer-undertaking + retrospective licence + interest architecture is the basis of Amazon's submission that Nokia's refusal of an interim licence can only be meant to force better terms (¶59)",
    "update": {
-    "label": "引用的時效見解已推翻",
-    "zh": "這裡引用的「過去期間全部要付」，已被最高法院推翻（¶219）。",
+    "label": "引用的兩個前提已變",
+    "zh": "這裡引用的「過去期間全部要付」，已被最高法院推翻（¶219）。該案¶53引用的「權利人可以提對自己最有利的條件」，在法院自己定條款時也不再成立（¶171、¶174–176）。",
     "by": "OASC-j",
     "pins": {
      "OASC-j": [
+      "171",
+      "174-176",
       "219"
+     ],
+     "GB100-j": [
+      "53"
      ]
     },
-    "kind": "note"
+    "kind": "part"
    }
   },
   {
@@ -13185,7 +13291,7 @@ window.LEX = {
    "orient": "+",
    "sign": "+",
    "anchor": "¶173-176",
-   "text": "在沒有法院決定以前，實施者的報價不會只因與法院評估的費率不完全相同就被認為不合理（¶173）；法院所定條款是實施者為免於禁制令所必須接受的單一條款（¶174、¶176）。「專利權人得取範圍內對己最有利之點」在法院定費率情境不成立（¶174）"
+   "text": "在沒有法院決定以前，實施者的報價不會只因與法院評估的費率不完全相同就被認為不合理（¶173）；法院所定的那一組條款，是實施者為免於禁制令所必須接受的（¶174、¶176）。「專利權人得取範圍內對己最有利之點」在法院定費率情境不成立（¶174）"
   },
   {
    "case": "OASC-j",
@@ -13249,7 +13355,7 @@ window.LEX = {
    "orient": "+",
    "sign": "+",
    "anchor": "¶176, ¶222",
-   "text": "法院受請求決定 FRAND 條款時，必須就特定授權用途定出單一條款與單一費率（¶176）；終審法院不適合自己做估值，發回 High Court（¶222）"
+   "text": "法院受請求決定 FRAND 條款時，必須就特定授權使用定出一組條款、一個費率（¶176）；終審法院不適合自己做估值，發回 High Court（¶222）"
   },
   {
    "case": "OASC-j",
@@ -13257,7 +13363,7 @@ window.LEX = {
    "orient": "+",
    "sign": "+",
    "anchor": "¶36-37, ¶73-75, ¶126-143, ¶222",
-   "text": "推論規則：當事人從事容易產生非 FRAND 結果的行為時，可合理推論該行為確有此效果，除非有相反證據或其他充分理由（¶128）。Optis 稱 Apple 對逐件專利授權的堅持是 hold out 的藍圖，一審未表異議，最高法院亦同（¶73–75）。CA 關於 hold out 影響 Apple 授權條款的認定有依據（¶143）；發回後可因 hold out 把費率定在三份授權最高者之上（¶222）"
+   "text": "推論規則：當事人從事容易產生非 FRAND 結果的行為時，可合理推論該行為確有此效果，除非有相反證據或其他充分理由（¶128）。Optis 稱 Apple 對逐件專利授權的堅持是 hold out 的藍圖，一審未表異議，最高法院亦同（¶73–75）。CA 關於 hold out 影響 Apple 授權條款的認定有依據（¶143）；發回後要判斷費率是否等於三份授權之一或落在其間，甚至可以想見因hold out而高於最高者（¶222）"
   },
   {
    "case": "OASC-j",
@@ -13265,7 +13371,7 @@ window.LEX = {
    "orient": "=",
    "sign": "=",
    "anchor": "¶186-187, ¶193, ¶199-201",
-   "text": "接觸之後：雙方會合意暫停時效（¶186）；讓實施者因談判所耗時間而受益、或要求權利人在各法域起訴以中斷時效，並不合理（¶199–200）。接觸之前：主張權利是權利人的事（¶186、¶193）；權利人遲至請求已罹於時效才主張者，上述論點不成立（¶201）"
+   "text": "接觸之後：有意願的雙方會合意暫停時效（¶186、¶200）；讓實施者因談判所耗時間而受益、或要求權利人在各法域起訴以中斷時效，並不合理（¶199–200）。接觸之前：主張權利是權利人的事（¶186、¶193）；權利人遲至請求已罹於時效才主張者，上述論點不成立（¶201）"
   },
   {
    "case": "OASC-j",
@@ -13273,7 +13379,7 @@ window.LEX = {
    "orient": "=",
    "sign": "=",
    "anchor": "¶173, ¶176, ¶188-194",
-   "text": "權利人的 FRAND 承諾，在沒有具拘束力的條款認定以前，應解釋為容許合理的意見差異（¶173）；法院定條款時依契約架構當事人應有的意思，只能有單一條款（¶176）。ETSI Guide 與 FAQ 沒有契約效力（¶188、¶192、¶194）"
+   "text": "權利人的 FRAND 承諾，在沒有具拘束力的條款認定以前，應解釋為容許合理的意見差異（¶173）；法院定條款時依契約架構當事人應有的意思，只能有一組條款（¶176）。ETSI Guide 與 FAQ 沒有契約效力（¶188、¶192、¶194）"
   },
   {
    "case": "OASC-j",
@@ -13281,15 +13387,7 @@ window.LEX = {
    "orient": "=",
    "sign": "=",
    "anchor": "¶38-46, ¶112-119, ¶161-167",
-   "text": "comparable 若受 hold up、hold out 或其他因素扭曲，估值者要判斷該因素影響結果的可能性、能否調整、與其他資訊相比的可靠性；沒有公式（¶39）。本身不能視為 FRAND 的費率，除非能作適當調整，否則不是有效的比較基礎（¶45）。推論方向規則：被認定過高的 comparable 只能證明它與它附近的費率太高（¶167）。會計專家的角色與一審的誤解（¶112–114）。交互授權不能只以占比相減處理（¶117）"
-  },
-  {
-   "case": "OASC-j",
-   "factor": "R11",
-   "orient": "−",
-   "sign": "-",
-   "anchor": "¶178-220",
-   "text": "「時效與 FRAND 無關」的命題被推翻：原則上不得要求為已罹於時效的請求付費換取免責（¶219）；雙方接觸並開始談判之後的時間不計入（¶179、¶200）"
+   "text": "comparable 若受 hold up、hold out 或其他因素扭曲，估值者要判斷該因素影響結果的可能性、能否調整、與其他資訊相比的可靠性；沒有公式（¶39）。本身不能視為 FRAND 的費率，除非能作適當調整，否則不是有效的比較基礎（¶45）。推論方向規則：被認定過高的 comparable 只能證明它與它附近的費率太高（¶167）。會計專家的角色與一審的誤解（¶112–114）。交叉授權不能只以占比相減處理（¶117）"
   },
   {
    "case": "OASC-j",
@@ -13297,7 +13395,7 @@ window.LEX = {
    "orient": "",
    "sign": "",
    "anchor": "¶37, ¶182, ¶186-194, ¶219",
-   "text": "有意願的授權人與被授權人是理想化的法律標準（¶37）；設定這個標準的目的是找出不受不公平談判行為扭曲的條款（¶187）。上訴法院對有意願的被授權人的要求裡，「主動聯絡權利人」被否定（¶186–194）；「不得以期間為由少付」須配合 ¶219 重讀：不肯付談判開始時已罹於時效的款項，不再當然等於無意願（¶182、¶219）"
+   "text": "有意願的授權人與被授權人是理想化的法律標準（¶37）；設定這個標準的目的是找出不受不公平談判行為扭曲的條款（¶187）。上訴法院對有意願的被授權人的要求裡，「主動聯絡權利人、預先存一筆權利金」都被否定（¶186–194）；「過去的銷售不管多久以前都要付」也不再一律成立：不肯付談判開始時已罹於時效的款項，不再當然等於無意願（¶182、¶219）"
   },
   {
    "case": "OASC-j",
@@ -13305,7 +13403,7 @@ window.LEX = {
    "orient": "",
    "sign": "",
    "anchor": "¶51, ¶64, ¶136, ¶162",
-   "text": "一審認定，權利人簽這些小額授權是為了在訴訟中有 comparables 可用（¶64）；最高法院認同這批授權不可靠（¶162）；四次技術審並非法院與當事人資源的有效運用，其結論對授權價值幾無意義（¶51）"
+   "text": "一審認定，權利人簽這些小額授權是為了在訴訟中有 comparables 可用（¶64）；最高法院認同這批授權不可靠（¶162）；四次技術審並非法院與當事人資源的有效運用，其結論對授權價值幾無意義；法院說，它們唯一的意義是顯示Apple多用力抗拒由英國法院定條件（¶51）"
   },
   {
    "case": "OASC-j",
@@ -13320,8 +13418,8 @@ window.LEX = {
    "factor": "N8",
    "orient": "",
    "sign": "",
-   "anchor": "¶35, ¶46, ¶115-119",
-   "text": "Unpacking：把 lump sum 拆回每台費率，並處理額外專利、交互授權、過去免責（¶46）；任何方法都得處理這些主觀因素（¶115–119）。以 running royalty 或 lump sum 給付是付款方式的問題，不是估值步驟（¶35）"
+   "anchor": "¶35, ¶46, ¶84, ¶115-119",
+   "text": "Unpacking：把 lump sum 拆回每台費率，並處理額外專利、交叉授權、過去免責（¶46）；任何方法都得處理一審所稱的三項主觀因素：權利金的不同算法、交叉授權、過去免責與未來權利金（¶84、¶115–119）。以 running royalty 或 lump sum 給付是付款方式的問題，不是估值步驟（¶35）"
   },
   {
    "case": "OASC-j",
@@ -13362,6 +13460,14 @@ window.LEX = {
    "sign": "",
    "anchor": "¶171-176",
    "text": "「有區間時，權利人可取對自己最有利的一端」在法院定費率時被推翻（¶171、¶174–176）；範圍概念只保留在評價報價與已合意條款的情境（¶172–173）"
+  },
+  {
+   "case": "OASC-j",
+   "factor": "N37",
+   "orient": "",
+   "sign": "",
+   "anchor": "¶178-220",
+   "text": "定FRAND條款時要考慮時效，看的是組合中相當比例專利所申請法域的相關時效（¶219）：原則上不得要求被授權人為談判開始時已罹於時效的過去銷售付費換取免責（¶179、¶183、¶219）。但談判所耗的時間不計入，視為時效自談判開始之日停止（¶200、¶219）；權利人拖到請求已罹於時效才主張的，不能靠「談判時間不計入」補回來（¶201）。個案事實可能讓付費期間更短或更長（¶219）。用在本案：Optis在2017年初首次向Apple主張，請求從2013年1月1日起算，還不到六年，也沒有人主張更短的外國時效，請求的期間因此維持（¶220）"
   },
   {
    "case": "TISC-j",
@@ -15518,7 +15624,7 @@ window.LEX = {
    "case": "OASC-j",
    "n": "7",
    "issue": "若有 FRAND 區間，專利權人是否有權取上端",
-   "holding": "否。法院定費率時須定單一條款與單一費率；有同樣合理的範圍時取中間",
+   "holding": "否。法院定費率時，須就同一種授權使用定出一組條款、一個費率；有同樣合理的範圍時取中間",
    "outcome": "推翻 CA",
    "side": "implementer"
   },
@@ -16666,7 +16772,7 @@ window.LEX = {
     "R7",
     "R3",
     "R8",
-    "R11"
+    "N37"
    ],
    "firstCase": "GB066-j",
    "status": "draft",
@@ -17838,7 +17944,7 @@ window.LEX = {
   {
    "id": "q-limitation",
    "q": "過去沒付的權利金，時效過了還要付嗎？要不要算利息？",
-   "a": "原則上，已經過了時效的部分不必付；沒過時效的部分照付。法院看的是，專利組合中相當比例專利申請地的時效期間。雙方接觸並開始談判之後的時間不計入時效，所以拖延談判不會讓該付的錢變少。個案事實可能讓期間更短或更長。例如Optis在2017年初向Apple主張，只要求從2013年1月1日起算，還不到六年，也沒有人主張更短的外國時效，所以整段都要付。利息方面，上訴法院認為過去的權利金可以加計利息，最高法院沒有處理這一點。",
+   "a": "原則上，已經過了時效的部分不必付；沒過時效的部分照付。法院看的是，專利組合中相當比例專利申請地的時效期間。雙方接觸並開始談判之後的時間不計入時效，所以拖延談判不會讓該付的錢變少。以Optis v Apple這件為例，Optis在2017年初向Apple主張，只要求從2013年1月1日起算，還不到六年，也沒有人主張更短的外國時效，所以整段都要付。個案事實可能讓期間更短或更長，但判決沒有舉例。利息方面，上訴法院認為過去的權利金可以加計利息，最高法院沒有處理這一點。",
    "steps": [
     {
      "case": "OASC-j",
@@ -17872,6 +17978,7 @@ window.LEX = {
     }
    ],
    "factors": [
+    "N37",
     "R11",
     "R3",
     "N33"
@@ -20847,6 +20954,8 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
             '<span class="slug">' + esc(by.sortDate) + "</span>" : "") + "</p>" +
       "<p>" + extLinks(linkPins(u.zh, u.pins, u.by)) + "</p>" + laterP(u.later) + "</div>";
   }
+  function retTag(f) { return f.retired ? ' <span class="tag" style="color:var(--warn)">' + (f.id === "N35" ? "還沒啟用" : "已退役") + "</span>" : ""; }
+  function movedTo(f) { return f.movedTo ? '<p class="moved">現在改看 <a href="#" data-view="factors" data-ffocus="' + f.movedTo + '">' + f.movedTo + " " + esc(factorBy(f.movedTo).slug) + "</a></p>" : ""; }
   function srcNote(f) { return f.srcNote ? '<p class="srcnote">' + esc(f.srcNote) + "</p>" : ""; }
   function stTag(u) {
     return u ? ' <span class="tag st ' + esc(u.kind || "") + '">' + esc(u.tag || u.label) + "</span>" : "";
@@ -21139,7 +21248,7 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
       s.push('<text x="' + n.x + '" y="' + n.ly + '" text-anchor="middle"' +
              (n.inner ? ' style="font-weight:700;fill:var(--ink)"' : "") + ">" + esc(n.slabel || n.label) + "</text>");
       s.push('<text class="yr" x="' + n.x + '" y="' + (n.ly + 12) + '" text-anchor="middle">' + (n.year || "") + "</text>");
-      s.push("<title>" + esc(n.label + "  " + n.cite + (n.gb ? "  [" + n.gb + "]" : "") +
+      s.push("<title>" + esc(n.label + "  " + n.cite + (n.gb ? "  [" + n.gb.replace("-j", "") + "]" : "") +
              "\n被連結 " + n.deg + " 次") + "</title></g>");
     });
     s.push("</svg>");
@@ -21164,8 +21273,8 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
     box.innerHTML = '<div class="card"><p class="kicker">聚焦節點</p>' +
       '<h3 style="margin:0 0 3px"><em>' + esc(n.label) + '</em> <span class="slug">' + esc(n.cite) + "</span></h3>" +
       '<p style="font-size:13px;color:var(--muted);margin:0 0 14px">' + n.tierName +
-        (n.inner ? " ・ 本資料夾核心判決" : " ・ 外部權威") +
-        (n.gb ? " ・ 內部代碼 " + n.gb : "") + "</p>" +
+        (n.inner ? " ・ 本站收錄的判決" : " ・ 外部權威") +
+        (n.gb ? " ・ 本站代碼" + n.gb.replace("-j", "") : "") + "</p>" +
       '<div class="grid c2"><div><p class="kicker">較早的判決，這一案承接或談到的</p>' +
       li(LEX.edges.filter(function (e) { return e.src === locked; }), "out") + "</div>" +
       '<div><p class="kicker">較晚的判決，承接或談到這一案的</p>' +
@@ -21194,7 +21303,7 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
 
   document.getElementById("edges").innerHTML = LEX.cases.map(function (c) {
     var es = LEX.edges.filter(function (e) { return e.src === c.code; });
-    return '<details class="acc"><summary>' + c.code + "　<em>" + esc(c.short) + "</em>" +
+    return '<details class="acc"><summary>' + c.code.replace("-j", "") + "　<em>" + esc(c.short) + "</em>" +
       '<span class="sub">' + es.length + " 條</span></summary>" +
       '<div class="body"><ol class="edge-list">' + es.map(function (e) {
         var t = nodeOf(e.dst);
@@ -21239,7 +21348,7 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
       return '<tr class="fam-' + f.fam + '"><th class="rowh">' +
         '<a href="#" class="pill" data-view="factors" data-ffocus="' + f.id + '">' + f.id + "</a> " +
         '<span class="slug">' + esc(f.slug) + "</span>" +
-        (f.sub !== f.fam ? ' <span class="tag">' + f.sub + "</span>" : "") + "</th>" +
+        (f.sub !== f.fam ? ' <span class="tag">' + f.sub + "</span>" : "") + retTag(f) + "</th>" +
         LEX.cases.map(function (c) {
           var a = KEY[f.id + "|" + c.code];
           if (!a) return "<td></td>";
@@ -21263,7 +21372,7 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
       : '<span class="slug">錨點：' + esc(a.anchor || "—") + "</span>";
     document.getElementById("cell").innerHTML =
       '<div class="card fam-' + f.fam + '"><p class="kicker"><span class="pill">' + f.id + "</span> " +
-      esc(f.slug) + "　·　" + c.code + " <em>" + esc(c.short) + "</em></p>" +
+      esc(f.slug) + "　·　" + c.code.replace("-j", "") + " <em>" + esc(c.short) + "</em></p>" +
       '<p style="font-size:13.5px;color:var(--muted);margin:0 0 10px">' + esc(f.gloss) + "</p>" +
       updBox(a.update || f.update) +
       '<p style="font-size:15px;margin:0 0 10px">' + esc(a.text) + "</p>" +
@@ -21342,14 +21451,14 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
       var open = (list.length <= 4 || f.id === fFocus) ? " open" : "";
       var badges = (f.sub !== f.fam ? ' <span class="tag">' + f.sub + "</span>" : "") +
         (TOP8[f.id] ? ' <span class="tag" style="color:var(--accent-ink)">入門八因子</span>' : "") +
-        (f.retired ? ' <span class="tag" style="color:var(--warn)">' + (f.id === "N35" ? "還沒啟用" : "已退役") + "</span>" : "") + stTag(f.update);
+        retTag(f) + stTag(f.update);
       return '<details class="fcard fam-' + f.fam + '" id="f-' + f.id + '"' + open + "><summary>" +
         '<span class="pill lg">' + f.id + "</span>" +
         '<div><span class="slug">' + esc(f.slug) + "</span>" + badges +
           (zhLine(f) || '<p class="zh" style="color:var(--ink-soft)">' + esc(brief(f.gloss, 120)) + "</p>") + "</div>" +
         '<div><div class="meter"><i style="width:' + (h / maxh * 100).toFixed(0) + '%"></i></div>' +
           '<span class="slug">' + (h ? h + " / " + LEX.cases.length + " 案" : "未觸發") + "</span></div>" +
-        '</summary><div class="body">' + updBox(f.update) +
+        '</summary><div class="body">' + movedTo(f) + updBox(f.update) +
         '<h5>字典定義</h5><p class="src">' + esc(f.gloss) + "</p>" +
         (f.anchorSrc ? '<h5>公開來源錨點（UK IPO 指引章節／判例）</h5><p class="src">' + esc(f.anchorSrc) + "</p>" + srcNote(f) : "") +
         (fc ? '<h5>首次在收錄案出現</h5><p style="font-size:14px"><a href="#" data-brief="' + fc.code + '">' +
@@ -21381,6 +21490,7 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
   });
   function setCaseFilter(code) {
     fonly = code;
+    document.querySelectorAll(".chip[data-fcase]").forEach(function (o) { o.setAttribute("aria-pressed", o.dataset.fcase === code); });
     var el = document.getElementById("f-case");
     if (el) el.value = code;
     renderFactors();
@@ -21396,8 +21506,13 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
   /* cross-view jumps */
   document.addEventListener("click", function (e) {
     var t = e.target.closest("[data-ffocus]");
-    if (t) { fFocus = t.dataset.ffocus; setTimeout(renderFactors, 0); return; }
-    var c = e.target.closest("[data-fcase][data-view]");
+    if (t) {   /* 跳到某個因子：先清掉所有篩選，免得目標被篩掉 */
+      fFocus = t.dataset.ffocus; ffam = "all"; fonly = "all"; fterm = "";
+      document.getElementById("f-q").value = ""; document.getElementById("f-case").value = "all";
+      document.querySelectorAll(".chip[data-ffam], .chip[data-fcase]").forEach(function (o) { o.setAttribute("aria-pressed", (o.dataset.ffam || o.dataset.fcase) === "all"); });
+      setTimeout(renderFactors, 0); return;
+    }
+    var c = e.target.closest("[data-fcase]");
     if (c) setTimeout(function () { setCaseFilter(c.dataset.fcase); }, 0);
   });
   renderFactors();
@@ -21423,7 +21538,7 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
       });
       shown += list.length;
       if (!list.length) return "";
-      return '<details class="acc" open><summary>' + c.code + "　<em>" + esc(c.short) + "</em> " +
+      return '<details class="acc" open><summary>' + c.code.replace("-j", "") + "　<em>" + esc(c.short) + "</em> " +
         '<span class="slug">' + esc(c.cite) + "</span>" + stTag(c.status) + '<span class="sub">' + list.length + " / " + all.length + " 個爭點</span></summary>" +
         '<div class="body"><div class="bar" style="margin:12px 0 4px">' + barHTML(tally(all), all.length, true) + "</div>" +
         '<p style="font-size:13px;color:var(--muted)">' + esc(c.judge) + (c.posture ? "　·　" + esc(brief(c.posture, 150)) : "") + "</p>" +
@@ -21456,7 +21571,7 @@ window.GUIDE = "This guidance relates to Standard Essential\nPatents licensing.\
   document.querySelector("#meta tbody").innerHTML = Object.keys(axes).map(function (ax) {
     return axes[ax].map(function (m, k) {
       return "<tr>" + (k === 0 ? '<td rowspan="' + axes[ax].length + '"><code>' + esc(ax) + "</code></td>" : "") +
-        '<td class="num">' + m.case + '</td><td style="font-size:13.5px">' + esc(m.value) + "</td></tr>";
+        '<td class="num">' + m.case.replace("-j", "") + '</td><td style="font-size:13.5px">' + esc(m.value) + "</td></tr>";
     }).join("");
   }).join("");
 
