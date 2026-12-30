@@ -806,14 +806,14 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
     <thead><tr><th style="width:190px">查核項目</th><th style="width:78px">結果</th><th>說明</th></tr></thead>
     <tbody>
       <tr><td>段號錨點是否真實存在</td><td><span class="tag add">100.0%</span></td>
-        <td>24案共<b>1245</b>個段號引用，逐一比對判決全文的段落編號，<b>全部存在</b>。
+        <td>24案共<b>1246</b>個段號引用，逐一比對判決全文的段落編號，<b>全部存在</b>。
             2026年12月以前這裡寫25個：6個是比對程式的誤判（判決文字檔換頁後的第一行沒有被認出來），其餘多半是把內文裡別件判決的段號當成本判決的段號，少數是把文字檔的行號當成段號。前一種現在先排除再比對，後一種已改正。</td></tr>
       <tr><td>段號覆蓋率</td><td><span class="tag">96%</span></td>
-        <td>538 筆因子適用中 <b>518 筆</b>帶得出段號。新世代的 tagging 有獨立的 Anchor 欄；舊世代（GB045／GB054／GB058／GB059）沒有，段號散在 Application 內文裡，由解析器以正規式撈出當備援。<b>備援撈出來的比 Anchor 欄髒</b>——
+        <td>538 筆因子適用中 <b>519 筆</b>帶得出段號。新世代的 tagging 有獨立的 Anchor 欄；舊世代（GB045／GB054／GB058／GB059）沒有，段號散在 Application 內文裡，由解析器以正規式撈出當備援。<b>備援撈出來的比 Anchor 欄髒</b>——
             以前對不上的多數來自備援路徑，因為內文也會引訴狀段號、他案段號與年份。教義要點另有45條，段號原本沒列、列得不全，或指到別件判決的同號段落，2026年12月逐條回判決補正。點段號跳不到正確位置時，先看它是不是備援來的。</td></tr>
       <tr><td>中性引註</td><td><span class="tag add">24 / 24</span></td>
         <td>21件以判決檔首行的<code>Neutral Citation Number</code>與tagging §1逐字比對；最高法院的3件不以該行開頭，改比對判決首頁的引註。</td></tr>
-      <tr><td>因子代碼對字典</td><td><span class="tag add">431 中 11 不符</span></td>
+      <tr><td>因子代碼對字典</td><td><span class="tag add">434 中 11 不符</span></td>
         <td><b>11 個集中在 GB068</b>——該檔寫得早，§3／§4的短名和現在的字典不同；原檔已註明以因子代碼為準，本站照辦並在該案卡片標註。另外，GB068有11列連內容也和代碼現在所指的因子不同，每列開頭寫明實際講的是什麼。其他檔案都相符。</td></tr>
       <tr><td>已退役或未啟用的代碼</td><td><span class="tag">6 個</span></td>
         <td>R11、N3、N12、N21、N24、N35 仍出現在舊 tagging 檔，但字典 §1–§3 已無定義列：R11的見解被最高法院推翻，2026年12月退役，改列N37；N3併入L3；N12併入R2；N21改編為N7.a；N24早先升格為R11；N35是保留編號，還沒有啟用。本站標為「已退役」（N35標「還沒啟用」）並附處置說明，不留白。</td></tr>
@@ -829,8 +829,8 @@ pre { background: var(--bg-alt); padding: 12px 14px; border-radius: 8px; overflo
         <td>GB054、GB058、GB059的N族表把內文欄叫做Engagement，GB068的爭點表把答案寫在Outcome欄，解析器以前不認得，所以有24格沒有內文、8個爭點沒有答案。2026年12月補上。</td></tr>
       <tr><td>標記內容是否對得上判決</td><td><span class="tag add">AI逐列核對</span></td>
         <td>2026年12月，AI把22件舊案的因子列、爭點表、教義要點、觀察事項、摘要與關係說明逐列對照判決全文，改寫、刪去或補上799處。最常見的錯有四種：把當事人的主張寫成法院的見解、把法院沒有決定的事寫成已決定、引到別件判決的段號、把跟隨前案說成「第一次」。這是AI做的核對，<b>沒有人逐句看過</b>，引用前請點段號自己確認。</td></tr>
-      <tr><td>英文引文是否逐字</td><td><span class="tag add">429 / 429</span></td>
-        <td>標記檔裡加了引號、四個字以上的英文共429段，逐字比對判決全文，全部找得到：414段在該件判決，15段出自站上收錄的其他判決。2026年12月更正以前，有近90段對不上：約7句在判決裡根本沒有（散在Unwired Planet兩件的11處），約20段和原文有出入，其餘是標記者自己的用語或轉述，卻加了引號。前兩種換回原文，後一種拿掉引號。</td></tr>
+      <tr><td>英文引文是否逐字</td><td><span class="tag add">433 / 433</span></td>
+        <td>標記檔裡加了引號、四個字以上的英文共433段，逐字比對判決全文，全部找得到：415段在該件判決，18段出自站上收錄的其他判決。2026年12月更正以前，有近90段對不上：約7句在判決裡根本沒有（散在Unwired Planet兩件的11處），約20段和原文有出入，其餘是標記者自己的用語或轉述，卻加了引號。前兩種換回原文，後一種拿掉引號。</td></tr>
       <tr><td>GB063、GB057 標記內容</td><td><span class="tag add">已更正</span></td>
         <td>GB063的標記檔把Arnold LJ不同意見書的論述寫成法院的見解，也有段號與出處寫錯；2026年12月逐列對照判決，改寫52行、刪去6行。GB057同樣改寫28行、刪去2行：有的把Nokia的主張寫成法官的看法，另有6處把Nokia的FRAND承諾寫成「不是第三人利益契約」；判決說它是，只是受益人也要承擔取得授權的義務（¶133、¶137）。</td></tr>
     </tbody>
@@ -1056,7 +1056,7 @@ window.LEX = {
   }
  ],
  "laterChecked": "2026-12-28",
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "dictPath": "source\\tag_dictionary.md",
  "latestCase": "OASC-j",
  "scope": "United Kingdom only — GB collection 18 + supplementary 6",
@@ -1324,13 +1324,13 @@ window.LEX = {
   },
   "citeBad": [],
   "text": {
-   "quotes": "429",
-   "quotesOwn": "414",
-   "quotesOther": "15",
+   "quotes": "433",
+   "quotesOwn": "415",
+   "quotesOther": "18",
    "quotesRest": "0",
-   "textFix": "843",
-   "quotesOk": "429",
-   "quotesLine": "全部找得到：414段在該件判決，15段出自站上收錄的其他判決。",
+   "textFix": "18",
+   "quotesOk": "433",
+   "quotesLine": "全部找得到：415段在該件判決，18段出自站上收錄的其他判決。",
    "factors": "64",
    "factorsRetired": "6",
    "zhDraft": "L4、L6、L16、N1、N11、N23、N25、N26、N29、N30、N36、N37、R7、R8、R10、R12",
@@ -1342,13 +1342,13 @@ window.LEX = {
    "ext": "50",
    "mb": "4.5",
    "pinsLine": "<b>全部存在<\/b>。",
-   "pins": "1245",
+   "pins": "1246",
    "pinsBad": "0",
    "pinsBadPct": "0.0%",
    "pinsOkPct": "100.0%",
    "pinsBadBy": "",
    "apps": "538",
-   "appsPinned": "518",
+   "appsPinned": "519",
    "appsPct": "96%",
    "rowsFixed": "799",
    "linkCited": "90",
@@ -1359,7 +1359,7 @@ window.LEX = {
    "citeOk": "24",
    "citeLine": "21",
    "citeHead": "3",
-   "labels": "431",
+   "labels": "434",
    "labelsBad": "11",
    "labelsBad68": "11",
    "labelsRest": "其他檔案都相符。"
@@ -1589,12 +1589,12 @@ window.LEX = {
    "series": "Unwired Planet v Huawei",
    "campaign": "",
    "brief": {
-    "summary": "Unwired Planet International Ltd v Huawei Technologies Co Ltd [2017] EWHC 711 (Pat) is the 807-paragraph Patents Court trial judgment of Mr Justice Birss handed down 5 April 2017, after a 20-day non-technical FRAND trial (24 October — 8 December 2016). It is the foundational FRAND methodology judgment of UK SEP law — the case that constituted the doctrinal substrate from which UPSC ([2020] UKSC 37 = GB045-j), EWCA 2018 ([2018] EWCA Civ 2344), and every downstream UK pilot derives. The judgment resolves: (i) whether the ETSI Clause 6.1 FRAND undertaking is legally enforceable by third-party implementers (yes, via French law stipulation pour autrui); (ii) whether there is a single set of FRAND terms in given circumstances (yes, per Birss J — later modified to \"range\" by EWCA 2018); (iii) whether the court can set FRAND rates (yes) …",
+    "summary": "Unwired Planet International Ltd v Huawei Technologies Co Ltd [2017] EWHC 711 (Pat) is the 807-paragraph Patents Court trial judgment of Mr Justice Birss handed down 5 April 2017, after a 20-day non-technical FRAND trial (24 October — 8 December 2016). It is the foundational FRAND methodology judgment of UK SEP law — the case that constituted the doctrinal substrate from which UPSC ([2020] UKSC 37 = GB045-j), EWCA 2018 ([2018] EWCA Civ 2344), and every downstream UK pilot derives. The judgment resolves: (i) whether the ETSI Clause 6.1 FRAND undertaking is legally enforceable by third-party implementers (yes, via French law stipulation pour autrui); (ii) whether there is a single set of FRAND terms in given circumstances (yes, per Birss J; the Court of Appeal disagreed in 2018, ¶121-125; for the current rule see Optis v Apple [2026] UKSC 40 ¶173-176) …",
     "doctrines": [
      {
       "title": "Constitutive doctrine — single set of FRAND terms (¶148-168, conclusion 806(4))",
       "anchor": "¶148-168",
-      "text": "\"for a given set of circumstances there will only be one set of FRAND terms and only one FRAND rate\" (¶164). This is the doctrinally most-disputed portion of the judgment; subsequently modified by EWCA 2018 ¶121-126 to a \"range\" of rates (\"concepts such as fairness and reasonableness do not sit easily with such a rigid approach\"; \"a number of sets of terms may all be fair and reasonable in a given set of circumstances\", EWCA ¶121) …",
+      "text": "\"for a given set of circumstances there will only be one set of FRAND terms and only one FRAND rate\" (¶164). This is the doctrinally most-disputed portion of the judgment. The Court of Appeal disagreed in 2018 (EWCA ¶121-125): \"concepts such as fairness and reasonableness do not sit easily with such a rigid approach\", and \"a number of sets of terms may all be fair and reasonable in a given set of circumstances\" (¶121), though the error \"had no material effect on the conclusion to which he came\" (¶129). …",
       "update": {
        "label": "要分成兩種情況",
        "zh": "上訴法院把「只有一組」改成可以有一個區間，最高法院再分開：法院自己定條款時，就同一種授權使用只有一組條款、一個費率（¶176）；評價報價或已談成的授權時，仍容許合理差距（¶173）。它沒有說這是恢復Birss J的見解。",
@@ -1713,7 +1713,7 @@ window.LEX = {
    },
    "watch": [
     "Doctrinal stability — most foundational holdings preserved. ETSI Clause 6.1 enforceability via French law (¶100-146); court can set FRAND rates (¶169); willing-licensee condition (¶167); FRAND is process (conclusion 806(6)); worldwide licence FRAND (¶524-572); Top-Down + comparable-licences methodology (¶170-196) …",
-    "Doctrinal modification — single-set-of-FRAND modified to range-of-rates by EWCA 2018. EWCA 2018 ¶121-126 holding that \"a number of sets of terms may all be fair and reasonable in a given set of circumstances\" supersedes Birss J ¶164. …",
+    "The Court of Appeal disagreed in 2018 with the single-set point. EWCA 2018 ¶121-126 holding that \"a number of sets of terms may all be fair and reasonable in a given set of circumstances\" departs from Birss J ¶164, without effect on the result (¶129). …",
     "Doctrinal stability — \"general\", not \"hard-edged\". Birss J held that the undertaking contains no hard-edged component (¶502, conclusion 806(9)); EWCA 2018 ¶176-210 and UPSC [112]-[119] agree. The descendant doctrine is L3 register-(a) \"single royalty price list available to all\" benchmark approach.",
     "Doctrinal modification — competition-law-as-substrate displaced by French-law-substrate. Birss J at ¶744(viii) + conclusion 806(2) holds FRAND is justiciable irrespective of Art 102. Watch-item closed: subsequent UK pilots (UPSC, MTH, GB058, etc.) all proceed on the French-law-substrate basis without revisiting."
    ],
@@ -1886,7 +1886,7 @@ window.LEX = {
    "series": "Unwired Planet v Huawei",
    "campaign": "",
    "brief": {
-    "summary": "Unwired Planet International Ltd & Anor v Huawei Technologies Co Ltd & Anor (Rev 1) [2018] EWCA Civ 2344 is the 291-paragraph Court of Appeal judgment of the court (Lord Kitchin + Lord Justice Floyd + Lady Justice Asplin) handed down 23 October 2018, on appeal from Birss J's 807-paragraph FRAND trial judgment ([2017] EWHC 711 (Pat) = UPHC-j). Three grounds of appeal: Ground 1 — whether a worldwide licence can be FRAND in principle and on the facts; Ground 2 — whether ND has a \"hard-edged\" component and whether UP's offer to Huawei was non-discriminatory; Ground 3 — whether UP was in dominant position and whether it abused that position by bringing premature litigation. All three grounds dismissed. The CA primarily affirms Birss J but modifies one key holding: the \"single set of FRAND terms\" doctrine is replaced by a range-of-rates doctrine (¶121-127) …",
+    "summary": "Unwired Planet International Ltd & Anor v Huawei Technologies Co Ltd & Anor (Rev 1) [2018] EWCA Civ 2344 is the 291-paragraph Court of Appeal judgment of the court (Lord Kitchin + Lord Justice Floyd + Lady Justice Asplin) handed down 23 October 2018, on appeal from Birss J's 807-paragraph FRAND trial judgment ([2017] EWHC 711 (Pat) = UPHC-j). Three grounds of appeal: Ground 1 — whether a worldwide licence can be FRAND in principle and on the facts; Ground 2 — whether ND has a \"hard-edged\" component and whether UP's offer to Huawei was non-discriminatory; Ground 3 — whether UP was in dominant position and whether it abused that position by bringing premature litigation. All three grounds dismissed. The CA affirms Birss J but disagrees with him on the single-set point: several sets of terms may be FRAND (¶121-125), without effect on the result (¶129) …",
     "doctrines": [
      {
       "title": "Constitutive doctrine — range-of-rates supplants single-set (¶121-127, conclusion on ground 1 ¶128-129)",
@@ -1953,7 +1953,7 @@ window.LEX = {
     "fromScope": true
    },
    "watch": [
-    "Range-of-rates followed by later judgments. It was not challenged in UPSC (GB053-j ¶22, GB068-j ¶33); later uses: GB053-j ¶22, GB058-j ¶317, GB068-j ¶275.",
+    "Later history of the point that several sets of terms may be FRAND. It was not challenged in UPSC (GB053-j ¶22, GB068-j ¶33). Later judgments repeated it as a \"range\" (GB053-j ¶22; GB068-j ¶275; GB058-j ¶317, where the judge still aimed at \"a much more precise range or even a single rate\"). …",
     "Doctrinal stability — hard-edged ND rejection affirmed by UPSC + downstream pilots. UPSC [112]-[119] and GB068 ¶276 reject the MFN reading. Watch-item closed.",
     "Doctrinal stability — Huawei v ZTE safe harbour affirmed. No subsequent UK pilot has reverted to rigid-code interpretation. Watch-item closed.",
     "Doctrinal stability — proportionality of the injunction. The CA sees nothing in the argument that the injunction was disproportionate (¶286) and leaves open the position after an abuse (¶283). UPSC [159]-[169] deals with a new point not argued below, damages instead of an injunction, and rejects it."
@@ -2564,7 +2564,7 @@ window.LEX = {
    "judge": "Arnold LJ (lead), Asplin LJ, Elisabeth Laing LJ (both concurring \"I agree\" only)",
    "date": "27 October 2022",
    "standards": "ETSI cellular-3G (UMTS) / cellular-4G (LTE) — Optis PO Portfolio implemented in Apple iPhone, iPad + Cellular, etc.",
-   "role": "Doctrinal chain-root for the Optis–Apple lineage (GB050 → GB055 → GB057 parallel); first-order authority for \"no benefit without burden\" and the FRAND-Injunction gateway; the reading of clause 6.1 as having international effect, not to be made through a UK lens only (GB058 ¶184(i)), comes from Meade J's first-instance judgment ([275]), a paragraph this appeal does not discuss. Mother-judgment candidate for the FRAND-Injunction branch.",
+   "role": "Doctrinal chain-root for the Optis–Apple lineage (GB050 → GB055 → GB057 parallel); first-order authority for the rule that an implementer \"cannot have the benefit of clause 6.1 without accepting the burden\" (¶69), and for the FRAND-Injunction gateway; the reading of clause 6.1 as having international effect, not to be made through a UK lens only (GB058 ¶184(i)), comes from Meade J's first-instance judgment ([275]), a paragraph this appeal does not discuss. Mother-judgment candidate for the FRAND-Injunction branch.",
    "posture": "Appeal by Apple (4 grounds) and cross-appeal by Optis (3 grounds) against Meade J's order of 5 Oct 2021 following Trial F. Key order: if Apple wishes to rely on Optis' ETSI undertaking, it must undertake to enter into the licence determined to be FRAND at Trial E (¶1). On 25 Oct 2021 Meade J accepted that undertaking and on that basis refused to grant an injunction (¶2).",
    "year": 2022,
    "short": "Optis v Apple (CA 22)",
@@ -4852,7 +4852,7 @@ window.LEX = {
    "judge": "Arnold LJ (dissenting, would allow); Phillips LJ (majority); Whipple LJ (majority, concurring with Phillips)",
    "date": "6 March 2025",
    "standards": "ETSI 2G/3G/4G/5G (Cellular SEPs); Avanci 5G Platform pool rate",
-   "role": "CA-level declaratory-jurisdiction anchor + split decision (Arnold LJ dissenting; Panasonic v Xiaomi [2024] EWCA Civ 1143 had already been split) + pool/platform licensing (an earlier CA case about a patent pool: Vestel v Access Advance [2021] EWCA Civ 440, ¶77-81) + first CA reaffirmation of N30",
+   "role": "CA-level declaratory-jurisdiction anchor + split decision (Arnold LJ dissenting; Panasonic v Xiaomi [2024] EWCA Civ 1143 had already been split) + pool/platform licensing (an earlier CA case about a patent pool: Vestel v Access Advance [2021] EWCA Civ 440, ¶77-81) + the service-out merits test applied at CA level (N30)",
    "posture": "Appeal from service-out set-aside; CPR Part 11 / PD 6B gateway (3) necessary-or-proper + (11) property-within-jurisdiction; CPR 63.14(2) service on registered-right proprietor",
    "year": 2025,
    "short": "Tesla v IDAC (CA)",
@@ -5566,7 +5566,7 @@ window.LEX = {
     "doctrines": [
      {
       "title": "First UK pilot on chipset-level-vs-OEM-level FRAND licensing dispute",
-      "anchor": "¶12-13, ¶31, ¶65-71, ¶71, ¶185",
+      "anchor": "¶12-13, ¶31, ¶65-71, ¶70-71, ¶185",
       "text": "(¶12-13, ¶31, ¶65-71). Huawei is alleged to have singled MediaTek out from a settled industry practice of OEM-level royalty-bearing licensing — and to have done so by demanding a chipset-level licence while continuing to license OEMs (whose products incorporate other chipset makers' chips, eg Qualcomm, Unisoc, also without chipset-level demands) and carving MediaTek-incorporating devices out of those OEM licences. …"
      },
      {
@@ -5617,7 +5617,7 @@ window.LEX = {
    "watch": [
     "Both sides hold SEPs, and who would be the net payer is contested (¶63-64, ¶69-71). In GB053-j and GB073-j it was conceded; in MTH-j it is contested at the jurisdiction stage, as it had been in Lenovo v Ericsson [2024] EWHC 846 (Ch) (quoted at ¶137). Stress-tests the v1.2.2 party-symmetry Meta-axis. …",
     "Doctrinal frontier — chipset-level / supply-chain-stratum discrimination (¶31, ¶65-71, ¶184-188). First UK pilot. The discrimination claim survives the merits test at jurisdiction stage; merits resolution pending. Watch-item: monitor whether other chipset manufacturers (Qualcomm, Unisoc) face similar SEP-holder…",
-    "Doctrinal frontier — NPE-divestment-as-discrimination-evidence pathway (¶31, quoting PoC para 11(v)). Partly redacted. MediaTek pleads that the only other SEP holder to ask it for a directly royalty-bearing licence is a non-practising entity to which Huawei recently divested patents, in what it says was not a genuine…",
+    "Fact-pattern to watch — SEPs divested to a non-practising entity (¶31, quoting PoC para 11(v)). Partly redacted. MediaTek pleads that the only other SEP holder to ask it for a directly royalty-bearing licence is a non-practising entity to which Huawei recently divested patents, in what it says was not a genuine…",
     "Doctrinal frontier — \"royalty-free\" / nominal-fee FRAND remedy (¶185). First UK pilot articulating that supply-chain-stratum discrimination may justify a nominal/zero-fee FRAND licence as the remedial outcome. Watch-item: monitor the pending UK FRAND trial (or the Beijing Anti-Trust Claim outcome) for first-instance…"
    ],
    "watchUpd": {
@@ -7962,8 +7962,8 @@ window.LEX = {
   {
    "case": "UPHC-j",
    "factor": "L8",
-   "orient": "+ (foundational origin)",
-   "sign": "+",
+   "orient": "− (injunction ought to be granted, ¶793; order left to a later hearing, ¶794)",
+   "sign": "-",
    "anchor": "¶167, ¶793-795",
    "text": "Constitutive substrate. An injunction ought to be granted because Huawei \"stand before the court without a licence but have the means to become licensed open to them\" (¶793). Where a defendant has refused terms found to be FRAND, granting an injunction is a proper exercise of the court's equitable jurisdiction (¶167). The judge adds that, even if starting the proceedings had been an abuse, refusing an injunction in 2017 would have been disproportionate (¶795, conclusion 807(19)). The argument that damages would be enough was first raised in the Supreme Court (GB045 ¶159)."
   },
@@ -8100,8 +8100,8 @@ window.LEX = {
    "factor": "R11",
    "orient": "= (substrate)",
    "sign": "=",
-   "anchor": "conclusion 807(21)",
-   "text": "Implicit substrate. Birss J at conclusion 807(21) holds damages should be at FRAND rate; subsequent doctrine on limitation-override (GB068 ¶186-206) extends the past-damages-on-FRAND-rate framework.",
+   "anchor": "¶807",
+   "text": "Implicit substrate. Birss J at conclusion 807(21) holds that damages, if awarded, would be at the FRAND rate. [The later view that limitation periods are disregarded when FRAND terms are set (GB068-j ¶186-206) was held wrong in Optis v Apple [2026] UKSC 40 (¶219): as a rule, claims already barred when negotiations began are left out (¶179, ¶219).]",
    "update": {
     "label": "提到的後續見解已推翻",
     "zh": "這裡引的GB068時效見解已被推翻（¶219）。以FRAND費率計算損害賠償的部分，最高法院沒有談。",
@@ -8249,8 +8249,8 @@ window.LEX = {
   {
    "case": "UPCA-j",
    "factor": "L6",
-   "orient": "+",
-   "sign": "+",
+   "orient": "−",
+   "sign": "-",
    "anchor": "¶286, ¶291",
    "text": "Affirmed substrate. Implementer who refuses court-determined FRAND remains exposed to injunction (¶286)."
   },
@@ -8265,8 +8265,8 @@ window.LEX = {
   {
    "case": "UPCA-j",
    "factor": "L8",
-   "orient": "+ (foundational articulation)",
-   "sign": "+",
+   "orient": "− (argument rejected, ¶286)",
+   "sign": "-",
    "anchor": "¶280-289",
    "text": "Proportionality after an abuse is left open. ¶283: \"it is not necessary to express a concluded view\", but \"we see considerable force in the judge's observation that he was 'far from being convinced' that a refusal of an injunction in 2017 would have been proportionate.\" The UK Supreme Court later dealt with proportionality on a different argument, damages in place of an injunction, which it says was not argued in the courts below (UPSC ¶159-169)."
   },
@@ -8420,7 +8420,7 @@ window.LEX = {
    "orient": "",
    "sign": "",
    "anchor": "¶121-127",
-   "text": "Constitutive doctrinal origin. ¶121-127 holds that there is a range of FRAND rates rather than a single set: \"a number of sets of terms may all be fair and reasonable in a given set of circumstances\" (¶121). N36 origin — every subsequent UK pilot's range-of-rates analysis traces here.",
+   "text": "Constitutive doctrinal origin. ¶121-127 holds that there need not be a single set of FRAND terms: \"a number of sets of terms may all be fair and reasonable in a given set of circumstances\" (¶121). N36 origin — every subsequent UK pilot's range-of-rates analysis traces here.",
    "update": {
     "label": "要分成兩種情況",
     "zh": "評價一方的報價或已談成的授權時，仍容許不只一種合理的條款（¶172–173）。法院自己定條款時，就同一種授權使用只能有一組條款、一個費率；有幾個同樣合理的費率就取中間（¶174–176）。該案¶125後半「兩組都是FRAND時任選其一」，最高法院說不該考慮（¶175）。",
@@ -9107,7 +9107,7 @@ window.LEX = {
    "orient": "− (rejected on facts; but + on temporal-preservation)",
    "sign": "-",
    "anchor": "¶39, ¶70-72, ¶76, ¶83-87",
-   "text": "Central — two CA-level articulations: (i) shield rejected where implementer only \"wants\" a licence on its own terms and at a time of its own choosing, reserving the right to decline altogether (¶70, ¶72, ¶76; Meade J [290], quoted at ¶39) — \"blank cheque\" argument rejected as mischaracterisation (¶71); (ii) shield preserved via late-change-of-heart principle (¶83-87) — implementer may change its mind and re-enter class of beneficiaries. First CA-level temporal-preservation limb, doctrinal precursor of GB058 ¶538, ¶943 late-change-of-heart and GB068 ¶187 active-initiating duty (which rebalances the temporal-preservation with a proactivity floor). UPSC [29] range-of-rates + SEP-owner's-choice principle CA-endorsed (¶70).",
+   "text": "Central — two CA-level articulations: (i) shield rejected where implementer only \"wants\" a licence on its own terms and at a time of its own choosing, reserving the right to decline altogether (¶70, ¶72, ¶76; Meade J [290], quoted at ¶39) — \"blank cheque\" argument rejected as mischaracterisation (¶71); (ii) shield preserved via late-change-of-heart principle (¶83-87) — implementer may change its mind and re-enter class of beneficiaries. First CA-level temporal-preservation limb, doctrinal precursor of GB058 ¶538, ¶943 late-change-of-heart and GB068 ¶187 active-initiating duty (which rebalances the temporal-preservation with a proactivity floor). At ¶70 the court relies on the Court of Appeal's 2018 conclusion that more than one set of terms may be FRAND and that the SEP owner may choose which to offer, which it says the Supreme Court \"noted without criticism at [29]\", and infers that the royalty set at Trial E could be higher than Apple's offer even if that offer was FRAND. UPSC reported that view and did not rule on it. [Optis v Apple [2026] UKSC 40 ¶175-176 has since held that a court setting the terms must identify a single set of terms with a single royalty rate, and disapproved the passage that let the owner offer either of two sets found FRAND.]",
    "update": {
     "label": "順帶提到的一點已變",
     "zh": "上訴判決¶70提到的「區間與權利人的選擇」，在法院自己定條款時不再成立（¶171–176）。後面提到的GB068¶187「主動聯絡」，最高法院也不採（¶187）。",
@@ -9141,7 +9141,7 @@ window.LEX = {
    "orient": "+",
    "sign": "+",
    "anchor": "¶3, ¶64, ¶66, ¶89-91, ¶94, ¶110",
-   "text": "The CA upholds the FRAND Injunction as the right form of remedy, because Optis is bound by its ETSI Undertaking and Apple may change its mind (¶90-91); proportionality is mentioned only in a general remark (¶64). CA rejects both (a) unqualified injunction (Optis' cross-appeal — insufficient provision for implementer change of mind, ¶91) and (b) no-injunction (Apple's alternative — would leave SEP owner without adequate remedy and promote hold out, ¶94). FRAND Injunction is the calibrated middle path: injunction by default, discharge on undertaking to take Court-Determined Licence. UPSC [164]-[167] damages-inadequacy reasoning CA-endorsed at ¶94. Meade J [340] \"substantive loss of rights for the patentee in respect of an ageing property right\" CA-affirmed (¶66; quoted at ¶45). The CA upholds an injunction that applies unless the implementer undertakes to take the Court-Determined Licence (¶3, ¶91, ¶110) — downstream in GB055 ¶184 (Apple's Trial F undertaking), GB057 ¶46 (FRAND-offramp structure), GB068 R3 CA-level engagement-duty synthesis."
+   "text": "The CA upholds the FRAND Injunction as the right form of remedy, because Optis is bound by its ETSI Undertaking and Apple may change its mind (¶90-91); proportionality is mentioned only in a general remark (¶64). CA rejects both (a) unqualified injunction (Optis' cross-appeal — insufficient provision for implementer change of mind, ¶91) and (b) no-injunction (Apple's alternative — would leave SEP owner without adequate remedy and promote hold out, ¶94). FRAND Injunction is the calibrated middle path: injunction by default, discharge on undertaking to take Court-Determined Licence. UPSC [164]-[167] damages-inadequacy reasoning CA-endorsed at ¶94. Meade J [340] \"substantive loss of rights for the patentee in respect of an ageing property right\" CA-affirmed (¶66; quoted at ¶45). The CA upholds an injunction that applies unless the implementer undertakes to take the Court-Determined Licence (¶3, ¶91, ¶110) — downstream in GB055 ¶184 (Apple's Trial F undertaking), GB057 ¶349, ¶351 (no injunction if Oppo commits to the licence set at Trial D), GB068 R3 CA-level engagement-duty synthesis."
   },
   {
    "case": "GB050-j",
@@ -10628,7 +10628,7 @@ window.LEX = {
    "orient": "− (pro-implementer refinement)",
    "sign": "-",
    "anchor": "¶34-39",
-   "text": "Anchor pilot for R12 register-(b) (form-choice — licence-form level). InterDigital invokes the Nokia v Oppo [269] Meade-J \"right to choose\" (SEP-owner's entitlement to choose among FRAND licence forms, not just forum) to argue the Portfolio declaration would be futile. ¶34-39 explicitly cites Nokia v Oppo [269] as the principal authority. Richards J (¶38) expressly flags the doctrine as \"recent and evolving\" and entertains that \"a court might balk at\" its most extreme consequence — that a SEP-owner could ignore a court's Portfolio-FRAND declaration in favour of some unspecified different FRAND offer. Treats the declaration as retaining latent utility for damages and competition-law purposes (¶39). First pilot judicial-scepticism signal on the right-to-choose's unlimited form — embedded structural humility within the R12 register. Doctrinal positioning within R12's 7-register taxonomy: GB052 register-(b) is a subject-matter application of the parent right-to-choose principle — the source articulation of which is GB057 [269]-[292] (register-(c) pretextuality / structural-difference scrutiny). GB052 considers the parent rule at licence-form level (Portfolio-vs-SEP-only) and leaves it open (¶38-39); GB054 ¶13(vii) restates it for the choice of court as agreed background, but there the judge did not need to decide whether InterDigital had such a right (GB054 ¶77) (register-(a) forum-choice); GB053 ¶152 anchors the comity-stage centre-of-gravity (register-(f)).",
+   "text": "Anchor pilot for R12 register-(b) (form-choice — licence-form level). InterDigital invokes the Nokia v Oppo [269] Meade-J \"right to choose\" (SEP-owner's entitlement to choose among FRAND licence forms, not just forum) to argue the Portfolio declaration would be futile. ¶34-39 explicitly cites Nokia v Oppo [269] as the principal authority. Richards J (¶38) expressly flags the doctrine as \"recent and evolving\" and entertains that \"a court might balk at\" its most extreme consequence — that a SEP-owner could ignore a court's Portfolio-FRAND declaration in favour of some unspecified different FRAND offer. Treats the declaration as retaining latent utility for damages and competition-law purposes (¶39). First pilot judicial-scepticism signal on the right-to-choose's unlimited form — embedded structural humility within the R12 register. Doctrinal positioning within R12's 7-register taxonomy: GB052 register-(b) is a subject-matter application of the parent right-to-choose principle — the source pilot of which is GB057 [271]-[292] (GB057 [269] reports Nokia's argument; register-(c) pretextuality / structural-difference scrutiny). GB052 considers the parent rule at licence-form level (Portfolio-vs-SEP-only) and leaves it open (¶38-39); GB054 ¶13(vii) restates it for the choice of court as agreed background, but there the judge did not need to decide whether InterDigital had such a right (GB054 ¶77) (register-(a) forum-choice); GB053 ¶152 anchors the comity-stage centre-of-gravity (register-(f)).",
    "update": {
     "label": "前提變窄",
     "zh": "法院定條款時，不該認定兩組不同的條款都是FRAND（¶175），就同一種授權使用只能定出一組（¶176）；授權範圍不同時（例如整個專利組合，或只含標準必要專利）能不能由權利人挑，最高法院沒有直接處理。",
@@ -10838,7 +10838,7 @@ window.LEX = {
    "orient": "+",
    "sign": "+",
    "anchor": "¶13, ¶77",
-   "text": "licensor-forum-choice-presumption (register-(a) forum-choice anchor — jurisdictional-application of GB057 [269] right-to-choose source articulation) — Anchor pilot for R12 register-(a) (forum-choice — jurisdictional level). ¶13(vii) summarises, as background not much in dispute, Nokia v Oppo 2023 HC [269]/[271]/[272]: where a range of licences could all be FRAND, the SEP owner chooses which court's FRAND formulation to offer (subject to bona-fide scrutiny). GB054-j supplies the R12 register-(a) substrate at the jurisdictional-choice level (UK Kigen procedure vs Munich Orange-Book / injunction proceedings). Doctrinal positioning within R12's 7-register taxonomy: GB054 register-(a) is a subject-matter application of the parent right-to-choose principle — the source articulation of which is GB057 [269]-[292] (register-(c) pretextuality / structural-difference scrutiny). GB054 does not apply the parent rule: the judge did not need to decide whether InterDigital has a \"right to choose\" where FRAND is determined, because it \"cannot have exercised such a right, even if it exists\": the German proceedings will not result in a FRAND determination in this case (¶77); GB052 ¶34-39 considers it at licence-form level and leaves it open (register-(b)); GB053 ¶152 anchors the comity-stage centre-of-gravity (register-(f)). Carved off R6 because doctrinally distinct: R6 = court's capacity to set FRAND; R12 = SEP-owner's presumptive forum-priority.",
+   "text": "licensor-forum-choice-presumption (register-(a) forum-choice anchor — the right to choose which court's FRAND terms to offer, stated by the judge at GB057 [271]-[272]; GB057 [269] is Nokia's argument) — Anchor pilot for R12 register-(a) (forum-choice — jurisdictional level). ¶13(vii) summarises, as background not much in dispute, Nokia v Oppo 2023 HC [269]/[271]/[272]: where a range of licences could all be FRAND, the SEP owner chooses which court's FRAND formulation to offer (subject to bona-fide scrutiny). GB054-j supplies the R12 register-(a) substrate at the jurisdictional-choice level (UK Kigen procedure vs Munich Orange-Book / injunction proceedings). Doctrinal positioning within R12's 7-register taxonomy: GB054 register-(a) is a subject-matter application of the parent right-to-choose principle — the source pilot of which is GB057 [271]-[292] (GB057 [269] reports Nokia's argument; register-(c) pretextuality / structural-difference scrutiny). GB054 does not apply the parent rule: the judge did not need to decide whether InterDigital has a \"right to choose\" where FRAND is determined, because it \"cannot have exercised such a right, even if it exists\": the German proceedings will not result in a FRAND determination in this case (¶77); GB052 ¶34-39 considers it at licence-form level and leaves it open (register-(b)); GB053 ¶152 anchors the comity-stage centre-of-gravity (register-(f)). Carved off R6 because doctrinally distinct: R6 = court's capacity to set FRAND; R12 = SEP-owner's presumptive forum-priority.",
    "update": {
     "label": "前提變窄",
     "zh": "這裡的推論起點，是「提出任一組FRAND條件就可以」。最高法院認為，同一件訴訟不該出現兩組FRAND條件（¶175–176）；兩國法院各定一組時怎麼辦，它沒有處理。",
@@ -11566,10 +11566,10 @@ window.LEX = {
    "orient": "= (anchor for register-(f); supports Lenovo on this instrument)",
    "sign": "=",
    "anchor": "¶152",
-   "text": "Anchor pilot for R12 register-(f) (legal-vs-commercial centre-of-gravity register). Arnold LJ ¶152: \"Legal centre of gravity, although not the commercial centre of gravity\" — first pilot articulation of a two-axis centre-of-gravity analysis (legal vs commercial) at the comity stage of the licensor-forum-choice-presumption inquiry. Two points supply the legal-centre-of-gravity anchor: Ericsson's jurisdiction challenge failed and was not appealed, and the English courts have exclusive jurisdiction over the 2011 MM Licence issues (¶152); commercial-centre-of-gravity recognised but treated as non-dispositive on this particular interim instrument. Doctrinal positioning within R12's 7-register taxonomy (per tag_dictionary.md §0 R12 entry): register-(f) operates at the comity-anchor selection stage and is doctrinally distinct from (a) forum-choice (GB054 anchor — jurisdictional application of Nokia v Oppo [269] right-to-choose), (b) form-choice (GB052 anchor — licence-form application + judicial-scepticism signal), (c) pretextuality / structural-difference scrutiny (GB057 anchor — source articulation of parent right-to-choose principle), (d) CA-anchor (GB063), (e) self-contradictory-posture cabin (GB100), and (g) utility-threshold-floor (GB065). Operates against Ericsson on the present interim instrument (Lenovo's Kigen-style declaration application) — the finding that the legal centre of gravity is in England answers Ericsson's argument that the US courts were first seised, and so supports Lenovo (¶152).",
+   "text": "Anchor pilot for R12 register-(f) (legal-vs-commercial centre-of-gravity register). Arnold LJ ¶152: \"Legal centre of gravity, although not the commercial centre of gravity\" — first pilot articulation of a two-axis centre-of-gravity analysis (legal vs commercial) at the comity stage of an application for an interim-licence declaration. The judgment does not mention a SEP owner's right to choose the forum; it says that forum shopping by SEP owners and implementers alike is \"equally to be deprecated\" (¶154). Two points supply the legal-centre-of-gravity anchor: Ericsson's jurisdiction challenge failed and was not appealed, and the English courts have exclusive jurisdiction over the 2011 MM Licence issues (¶152); commercial-centre-of-gravity recognised but treated as non-dispositive on this particular interim instrument. Doctrinal positioning within R12's 7-register taxonomy (per tag_dictionary.md §0 R12 entry): register-(f) operates at the comity-anchor selection stage and is doctrinally distinct from (a) forum-choice (GB054: ¶13(vii) states the principle as agreed background; ¶77 leaves open whether the owner has the right), (b) form-choice (GB052 ¶34-39: argued for the form of licence and left open, with a sceptical remark at ¶38), (c) pretextuality / structural-difference scrutiny (GB057 anchor — applies the right to choose, taken from UPCA ¶125, to terms from two different courts), (d) CA-anchor (Acer v Nokia [2026] EWCA Civ 564 ¶85, ¶88; until 2026-12-29 this list named GB063, which does not deal with the point), (e) self-contradictory-posture cabin (GB100), and (g) utility-threshold-floor (GB065). Operates against Ericsson on the present interim instrument (Lenovo's application for a declaration that a willing licensor would grant an interim licence, modelled on Panasonic v Xiaomi, ¶102) — the finding that the legal centre of gravity is in England answers Ericsson's argument that the US courts were first seised, and so supports Lenovo (¶152).",
    "update": {
-    "label": "引用的依據不成立",
-    "zh": "這一列把GB063當成權利人優先選法院的上訴審依據。那件的多數意見沒有談管轄的爭點（¶153），而且已被改判（¶220）；最高法院另外說，同一個爭議怎麼定性，不該取決於誰先起訴（¶175）。",
+    "label": "引用的依據已更換",
+    "zh": "這一列原本把GB063當成上訴審依據，2026年12月29日改列Acer v Nokia（[2026] EWCA Civ 564第85、88段）。GB063的多數意見沒有談管轄的爭點（¶153），而且已被改判（¶220）；最高法院另外說，同一個爭議怎麼定性，不該取決於誰先起訴（¶175）。",
     "by": "TISC-j",
     "pins": {
      "TISC-j": [
@@ -11578,7 +11578,7 @@ window.LEX = {
       "220"
      ]
     },
-    "kind": "part",
+    "kind": "note",
     "later": {
      "zh": "另有上訴審依據（2026年5月）：權利人在每件案子都可以選自己認為最有利的審理地，法院同時說，挑選法院不該鼓勵（[2026] EWCA Civ 564第88段）；實施人對那個法院有正當、有根據的異議時例外（[2025] EWCA Civ 1383第70段）。",
      "pins": {}
@@ -13126,7 +13126,7 @@ window.LEX = {
    "orient": "+ (raised; merits deferred)",
    "sign": "+",
    "anchor": "¶31",
-   "text": "Raised in REDACTED form at PoC para 11(v), quoted at ¶31: \"aside from a non-practising entity ([REDACTED], which does not appear to be a genuine arms-length entity vis-a-vis Huawei) to which Huawei recently divested a number of patents in its SEP portfolio (a transaction which does not appear to be a genuine arms-length transaction)\". MediaTek's point is that, apart from that entity, no other SEP holder has asked it to take a directly royalty-bearing licence in this way. First UK pilot foregrounding NPE-divestment as a discrimination-evidence pathway — the divestment is a fact-pattern not yet codified in L14 dictionary. Operative on the pleadings; merits deferred."
+   "text": "Raised in REDACTED form at PoC para 11(v), quoted at ¶31: \"aside from a non-practising entity ([REDACTED], which does not appear to be a genuine arms-length entity vis-a-vis Huawei) to which Huawei recently divested a number of patents in its SEP portfolio (a transaction which does not appear to be a genuine arms-length transaction)\". MediaTek's point is that, apart from that entity, no other SEP holder has asked it to take a directly royalty-bearing licence in this way. In the passages the judgment quotes, the divestment is mentioned only to explain away the one exception to that statement; the discrimination plea at ¶34 does not rely on it. Editorial: a fact-pattern to watch. Merits deferred."
   },
   {
    "case": "MTH-j",
@@ -13643,7 +13643,7 @@ window.LEX = {
    "case": "UPHC-j",
    "n": "2",
    "issue": "Is there only one set of FRAND terms in a given set of circumstances?",
-   "holding": "Yes — single FRAND set doctrine (¶164). [Note: subsequently modified by EWCA 2018 ¶121-126 to range-of-rates doctrine.]",
+   "holding": "Yes — single FRAND set doctrine (¶164). [Note: the Court of Appeal disagreed in 2018: \"a number of sets of terms may all be fair and reasonable in a given set of circumstances\" (EWCA ¶121), without effect on the result (¶129). The current rule is in Optis v Apple [2026] UKSC 40: some latitude when an offer or an agreed licence is judged (¶173); a single set of terms including a single royalty rate when a court sets them (¶174-176).]",
    "outcome": "Neither side's submission accepted (¶158, ¶161); in effect it helped UP, since only the worldwide licence could then be FRAND (¶572)",
    "side": "licensor",
    "update": {
@@ -13807,7 +13807,7 @@ window.LEX = {
    "case": "UPCA-j",
    "n": "4",
    "issue": "Is there only one set of FRAND terms in given circumstances (Birss J ¶164)?",
-   "holding": "No — range-of-rates doctrine. \"a number of sets of terms may all be fair and reasonable in a given set of circumstances\" (¶121). When a tribunal decides, it \"will normally declare one set of terms as FRAND\"; if, however, two sets are each found to be FRAND, \"the SEP owner will satisfy its obligation to ETSI if it offers either one of them\" (¶125).",
+   "holding": "No — several sets of terms may be FRAND. \"a number of sets of terms may all be fair and reasonable in a given set of circumstances\" (¶121). When a tribunal decides, it \"will normally declare one set of terms as FRAND\"; if, however, two sets are each found to be FRAND, \"the SEP owner will satisfy its obligation to ETSI if it offers either one of them\" (¶125). [The Supreme Court has endorsed the first of these two statements in ¶125 and disapproved the second: a court that sets the terms must identify a single set, Optis v Apple [2026] UKSC 40 ¶175-176.]",
    "outcome": "Pro-Huawei (doctrinal modification of Birss J)",
    "side": "implementer",
    "update": {
